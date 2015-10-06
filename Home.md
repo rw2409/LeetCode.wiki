@@ -1,0 +1,39 @@
+# Indexing by Tags
+## Data-Structure
+### Linked List
+### Stack
+### Heap
+### Trie
+### Hash Table
+
+## Tree and Binary Search 
+### Tree
+### Binary Search Tree
+### Binary Search
+### Divide and Conquer
+
+## Recursion and Optimization
+### Recursion
+### Greedy
+### Dynamic Programming
+### Backtracking
+
+## Graph
+### Graph
+### Topological Sort
+### Depth-first Search
+### Breadth-first Search
+### Union Find
+
+## String and Arrays
+### Two Pointers
+### Sort
+### String
+### Array
+
+## Tricks and Math
+### Math
+### Bit Manipulation
+
+## Design
+### Design
