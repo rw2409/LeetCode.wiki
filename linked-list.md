@@ -5,11 +5,14 @@
 1. Add Two Numbers: <https://leetcode.com/submissions/detail/42327108/>
 1. Merge k Sorted Lists: <https://leetcode.com/submissions/detail/42561979/> [PriorityQueue]
 1. Reverse Nodes in k-Group: <https://leetcode.com/submissions/detail/42599726/> [Recursion || iterative]
+1. Rotate List: <https://leetcode.com/submissions/detail/42603511/>
+
+
 
 # Notes
 * Create a [Dummy Header](https://github.com/rw2409/LeetCode/blob/master/algo/src/wr/leetcode/algo/add_two_numbers/Solution.java#L11) (with two pointers helper and ret, helper moves as list is being appended); When a problem involves removal/modification, head to list could be changed, therefore always need a dummy head.
 
-* Two pointer [fast, slow] for [rotate-list](https://leetcode.com/problems/rotate-list/) and [remove-nth-node-from-end-of-list](https://leetcode.com/problems/remove-nth-node-from-end-of-list/). Watch for N is greater than length of the list.
+* Two pointer [fast, slow] for [rotate-list](https://leetcode.com/problems/rotate-list/) and [remove-nth-node-from-end-of-list](https://leetcode.com/problems/remove-nth-node-from-end-of-list/). Watch for N is greater than length of the list and N is equal to 0.
 
 * Null cannot initiate a stream
 
