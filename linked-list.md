@@ -6,6 +6,7 @@
 1. Merge k Sorted Lists: <https://leetcode.com/submissions/detail/42561979/> [PriorityQueue]
 1. Reverse Nodes in k-Group: <https://leetcode.com/submissions/detail/42599726/> [Recursion || iterative]
 1. Rotate List: <https://leetcode.com/submissions/detail/42603511/>
+1. Remove Duplicates from Sorted List: <https://leetcode.com/submissions/detail/42606974/>
 
 
 
