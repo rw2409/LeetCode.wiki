@@ -18,3 +18,9 @@
 * Null cannot initiate a stream
 
 * TEST CASE: Null, single node, multiple nodes
+
+* find n indexed (starting with 0) node of list:
+`
+List node = header;
+for ( int i = 0; i < n; ++i) { node = node.next}; node is the n indexed node now.
+`
