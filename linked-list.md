@@ -22,7 +22,7 @@
 
 * TEST CASE: Null, single node, multiple nodes
 
-* ![Index table](https://www.dropbox.com/s/230pw56rkn8c5zz/%E5%B9%BB%E7%81%AF%E7%89%871.jpg?dl=0)
+* [Index table](https://www.dropbox.com/sc/c3z8k533to21ivx/AADxn8M5lU-lR-Ndr5WysE1ja)
 
 * find n indexed (starting with 0) node of list:
 `
