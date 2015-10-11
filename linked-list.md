@@ -17,6 +17,8 @@
 
 * Null cannot initiate a stream
 
+* Sorting differences: Bubble, Selection, Insertion
+
 * TEST CASE: Null, single node, multiple nodes
 
 * find n indexed (starting with 0) node of list:
