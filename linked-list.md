@@ -9,6 +9,8 @@
 # Notes
 * Create a [Dummy Header](https://github.com/rw2409/LeetCode/blob/master/algo/src/wr/leetcode/algo/add_two_numbers/Solution.java#L11) (with two pointers helper and ret, helper moves as list is being appended); When a problem involves removal/modification, head to list could be changed, therefore always need a dummy head.
 
+* Two pointer [fast, slow] for [rotate-list](https://leetcode.com/problems/rotate-list/) and [remove-nth-node-from-end-of-list](https://leetcode.com/problems/remove-nth-node-from-end-of-list/). Watch for N is greater than length of the list.
+
 * Null cannot initiate a stream
 
 * TEST CASE: Null, single node, multiple nodes
