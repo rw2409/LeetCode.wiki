@@ -1,7 +1,7 @@
 # Indexing by Tags
 ## Data-Structure
 ### [Linked List](https://github.com/rw2409/LeetCode/wiki/linked-list)
-### Stack
+### [Stack](https://github.com/rw2409/LeetCode/wiki/stack)
 ### Heap
 ### Trie
 ### Hash Table
