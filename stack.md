@@ -5,4 +5,4 @@
 1. Simplify Path: <https://leetcode.com/submissions/detail/42701646/>
 
 # Notes
-* Using a stack keep track of a increasing/decreasing values:[Trapping Rain Water](https://leetcode.com/submissions/detail/26418788/)
+* Using a stack keep track of a non-decreasing region(holes in between will be higher than both left/right neighbors):[Trapping Rain Water](https://leetcode.com/submissions/detail/26418788/),[Largest Rectangle in Histogram](https://leetcode.com/submissions/detail/42710773/)
