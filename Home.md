@@ -2,8 +2,8 @@
 ## Data-Structure
 ### [Linked List](https://github.com/rw2409/LeetCode/wiki/linked-list)
 ### [Stack](https://github.com/rw2409/LeetCode/wiki/stack)
-### Heap
-### Trie
+### [Heap](https://github.com/rw2409/LeetCode/wiki/heap)
+### [Trie](https://github.com/rw2409/LeetCode/wiki/trie)
 ### Hash Table
 
 ## Tree and Binary Search 
