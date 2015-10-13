@@ -17,6 +17,6 @@
 * While Zig-zag is using double buffer 
 [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/submissions/detail/42723837/)
 
-* Reverse Polish expression:
-[Convert infix to postfix: Basic Calculator](https://leetcode.com/submissions/detail/33287588/)
+* Reverse Polish expression ([Conversion Algorithm](http://csis.pace.edu/~wolf/CS122/infix-postfix.htm)) :
+[Convert infix to postfix: Basic Calculator](https://leetcode.com/submissions/detail/33287588/) 
 [Evaluate postfix: Evaluate Reverse Polish Notation](https://leetcode.com/submissions/detail/26422561/)
