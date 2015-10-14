@@ -2,8 +2,7 @@
 [Problems](https://leetcode.com/tag/heap/)
 
 # Previous Bugs
-1. Simplify Path: <https://leetcode.com/submissions/detail/42701646/>
+1. Kth Largest Element in an Array: <https://leetcode.com/submissions/detail/42929155/> [ BETTER METHOD: Divide&Conquer]
 
 # Notes
-* While Zig-zag is using double buffer 
-[Binary Tree Zigzag Level Order Traversal](https://leetcode.com/submissions/detail/42723837/)
+* Merging or k-th largest/minimum element
