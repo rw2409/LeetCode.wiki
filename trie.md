@@ -2,10 +2,10 @@
 [Problems](https://leetcode.com/tag/trie/)
 
 # Previous Bugs
-1. Simplify Path: <https://leetcode.com/submissions/detail/42701646/>
+1. Word Search II: <https://leetcode.com/submissions/detail/43142719/> [Array Implementation ]
 
 # Notes
-* Use iterative implementation instead of recursive for plain matching: more efficient
+* Use iterative implementation instead of recursive for plain matching: more efficient [Array Implementation more efficient]
 [Implement Trie (Prefix Tree)](https://leetcode.com/submissions/detail/43132154/)
 
 * However, for wild-card matching, it's more efficient to use a recursive version implementation
