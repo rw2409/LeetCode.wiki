@@ -4,7 +4,7 @@
 ### [Stack](https://github.com/rw2409/LeetCode/wiki/stack)
 ### [Heap](https://github.com/rw2409/LeetCode/wiki/heap)
 ### [Trie](https://github.com/rw2409/LeetCode/wiki/trie)
-### Hash Table
+### [HashTable](https://github.com/rw2409/LeetCode/wiki/HashTable)
 
 ## Tree and Binary Search 
 ### Tree
