@@ -4,6 +4,7 @@
 # Previous Bugs
 1. Longest Substring Without Repeating Characters: <https://leetcode.com/submissions/detail/43298286/>
 1. Group Anagrams: <https://leetcode.com/submissions/detail/43304171/>
+1. 4SUM: <https://leetcode.com/submissions/detail/43316374/>
 
 # Notes
 * [SUDOKU column mapping using 3-d array](https://leetcode.com/submissions/detail/43307925/)[SUDOKU SOLVER RECURRSIVE](https://leetcode.com/submissions/detail/43310723/)
