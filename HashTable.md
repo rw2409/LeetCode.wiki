@@ -7,6 +7,7 @@
 1. 4SUM: <https://leetcode.com/submissions/detail/43316374/>
 1. Duplicates check: <https://leetcode.com/submissions/detail/43319113/>
 1. Max Points on a Line: <https://leetcode.com/submissions/detail/43320851/>
+1. Happy Number: <https://leetcode.com/submissions/detail/30798051/> [Practice]
 
 # Notes
 * [SUDOKU column mapping using 3-d array](https://leetcode.com/submissions/detail/43307925/)[SUDOKU SOLVER RECURRSIVE](https://leetcode.com/submissions/detail/43310723/)
