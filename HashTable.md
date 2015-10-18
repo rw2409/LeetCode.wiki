@@ -6,4 +6,4 @@
 1. Group Anagrams: <https://leetcode.com/submissions/detail/43304171/>
 
 # Notes
-* [SUDOKU column mapping using 3-d array](https://leetcode.com/submissions/detail/43307925/)
+* [SUDOKU column mapping using 3-d array](https://leetcode.com/submissions/detail/43307925/)[SUDOKU SOLVER RECURRSIVE](https://leetcode.com/submissions/detail/43310723/)
