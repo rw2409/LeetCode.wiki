@@ -2,7 +2,7 @@
 [Problems](https://leetcode.com/tag/hash-table/)
 
 # Previous Bugs
-1. Word Search II: <https://leetcode.com/submissions/detail/43142719/> [Array Implementation ]
+1. Longest Substring Without Repeating Characters: <https://leetcode.com/submissions/detail/43298286/>
 
 # Notes
 * However, for wild-card matching, it's more efficient to use a recursive version implementation
