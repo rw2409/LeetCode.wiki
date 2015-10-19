@@ -10,6 +10,7 @@
 1. Happy Number: <https://leetcode.com/submissions/detail/30798051/> [Practice]
 1. Minimum Window Substring: <https://leetcode.com/submissions/detail/43370543/>
 1. Repeated DNA Sequences: <https://leetcode.com/submissions/detail/43379601/>
+1. Count Primes: <https://leetcode.com/submissions/detail/30801678/> [UNDRE STAND the mark-off algorithm]
 
 # Notes
 * [SUDOKU column mapping using 3-d array](https://leetcode.com/submissions/detail/43307925/)[SUDOKU SOLVER RECURRSIVE](https://leetcode.com/submissions/detail/43310723/)
