@@ -12,6 +12,8 @@
 1. Repeated DNA Sequences: <https://leetcode.com/submissions/detail/43379601/>
 1. Count Primes: <https://leetcode.com/submissions/detail/30801678/> [UNDRE STAND the mark-off algorithm]
 1. Substring with Concatenation of All Words <https://leetcode.com/submissions/detail/43409059/>
+
+
 # Notes
 * [SUDOKU column mapping using 3-d array](https://leetcode.com/submissions/detail/43307925/)[SUDOKU SOLVER RECURRSIVE](https://leetcode.com/submissions/detail/43310723/)
 * [Word Pattern](https://leetcode.com/problems/word-pattern/) and [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) same problem: Map + Set + length match
