@@ -12,6 +12,10 @@
 ## Single Tree Recursive:
 * information pass: top-down [Validate Binary Search Tree](https://leetcode.com/submissions/detail/43516304/)
 * information pass: bottom-up [Maximum Depth of Binary Tree](https://leetcode.com/submissions/detail/43517457/)
+* bottom-up: different left/right child tree
+[Unique Binary Search Trees](https://leetcode.com/submissions/detail/43518992/), 
+[Unique Binary Search Trees II](https://leetcode.com/submissions/detail/43521439/)
+(Watch out for the copy behavior and case when n == 0 or 1)
 
 ## Two-Tree Comparison:
 * Recursive--check for null root (single, both, none):
