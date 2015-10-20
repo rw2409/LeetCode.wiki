@@ -5,9 +5,13 @@
 1. Word Search II: <https://leetcode.com/submissions/detail/43142719/> [Array Implementation ]
 
 # Notes
-## TreeTraversal
+## Tree Traversal
 * In-Order/Post-Order/Pre-Order: Recursive + Iterative using Stack <https://github.com/rw2409/LeetCode/wiki/stack>
 * Level-Order/Zig-Zag: [BFS](http://www.cnblogs.com/easonliu/p/4454213.html)/[double buffer](https://leetcode.com/submissions/detail/42723837/)
+
+## Single Tree Recursive:
+* information pass: top-down [Validate Binary Search Tree](https://leetcode.com/submissions/detail/43516304/)
+* information pass: bottom-up [Maximum Depth of Binary Tree](https://leetcode.com/submissions/detail/43517457/)
 
 ## Two-Tree Comparison:
 * Recursive--check for null root (single, both, none):
