@@ -7,8 +7,8 @@
 ### [HashTable](https://github.com/rw2409/LeetCode/wiki/HashTable)
 
 ## Tree and Binary Search 
-### Tree
-### Binary Search Tree
+### [Tree](https://github.com/rw2409/LeetCode/wiki/tree)
+### [Binary Search Tree](https://github.com/rw2409/LeetCode/wiki/BinarySearchTree)
 ### Binary Search
 ### Divide and Conquer
 
