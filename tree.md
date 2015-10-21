@@ -12,7 +12,9 @@
 
 ## Single Tree Recursive:
 * information pass: top-down [Validate Binary Search Tree](https://leetcode.com/submissions/detail/43516304/)
-* information pass: bottom-up [Maximum Depth of Binary Tree](https://leetcode.com/submissions/detail/43517457/)
+* information pass: bottom-up
+[Maximum Depth of Binary Tree](https://leetcode.com/submissions/detail/43517457/),
+[Minimum Depth of Binary Tree](https://leetcode.com/submissions/detail/43623294/)(different with maxDepth)
 * bottom-up: different left/right child tree
 [Unique Binary Search Trees](https://leetcode.com/submissions/detail/43518992/), 
 [Unique Binary Search Trees II](https://leetcode.com/submissions/detail/43521439/)
