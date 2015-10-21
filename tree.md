@@ -8,6 +8,7 @@
 ## Tree Traversal
 * In-Order/Post-Order/Pre-Order: Recursive + Iterative using Stack <https://github.com/rw2409/LeetCode/wiki/stack>
 * Level-Order/Zig-Zag: [BFS](http://www.cnblogs.com/easonliu/p/4454213.html)/[double buffer](https://leetcode.com/submissions/detail/42723837/)
+* Recover from Inorder and [Post-Order](https://leetcode.com/submissions/detail/43621301/) or [Pre-Order](https://leetcode.com/submissions/detail/43619306/), not necessarily BST. If BST, could leverage binary search to speedup
 
 ## Single Tree Recursive:
 * information pass: top-down [Validate Binary Search Tree](https://leetcode.com/submissions/detail/43516304/)
