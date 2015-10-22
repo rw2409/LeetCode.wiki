@@ -5,6 +5,7 @@
 1. [Balanced Binary Tree](https://leetcode.com/submissions/detail/43715286/), watch for definition of balanced.
 1. [Path Sum: definition of path](https://leetcode.com/submissions/detail/43724806/)
 1. [Path Sum ii: order of parent/child nodes](https://leetcode.com/submissions/detail/43727560/)
+1. [Populating Next Right Pointers in Each Node](https://leetcode.com/submissions/detail/43731707/), [Populating Next Right Pointers in Each Node II](https://leetcode.com/submissions/detail/43733100/) worth redoing.
 
 # Notes
 ## Tree Traversal
