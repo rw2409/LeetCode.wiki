@@ -2,7 +2,9 @@
 [Problems](https://leetcode.com/tag/tree/)
 
 # Previous Bugs
-1. Word Search II: <https://leetcode.com/submissions/detail/43142719/> [Array Implementation ]
+1. [Balanced Binary Tree](https://leetcode.com/submissions/detail/43715286/), watch for definition of balanced.
+1. [Path Sum: definition of path](https://leetcode.com/submissions/detail/43724806/)
+1. [Path Sum ii: order of parent/child nodes](https://leetcode.com/submissions/detail/43727560/)
 
 # Notes
 ## Tree Traversal
