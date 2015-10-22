@@ -14,9 +14,14 @@
 [Level-Order-Bottom](https://leetcode.com/submissions/detail/43712721/)
 * Recover from Inorder and [Post-Order](https://leetcode.com/submissions/detail/43621301/) or [Pre-Order](https://leetcode.com/submissions/detail/43619306/), not necessarily BST. If BST, could leverage binary search to speedup
 * [Recover swapped notes](https://leetcode.com/submissions/detail/24312420/)
+* [Flatten Binary Tree to Linked List(connect after recursive calls)](https://leetcode.com/submissions/detail/43729931/)
 
 ## Single Tree Recursive:
-* information pass: top-down [Validate Binary Search Tree](https://leetcode.com/submissions/detail/43516304/)
+* information pass: top-down
+[Validate Binary Search Tree](https://leetcode.com/submissions/detail/43516304/)
+,[Path Sum](https://leetcode.com/submissions/detail/43724806/)
+,[Path Sum ii](https://leetcode.com/submissions/detail/43727560/)
+
 * information pass: bottom-up
 [Maximum Depth of Binary Tree](https://leetcode.com/submissions/detail/43517457/),
 [Minimum Depth of Binary Tree](https://leetcode.com/submissions/detail/43623294/)(different with maxDepth)
