@@ -23,7 +23,7 @@
 ,[Path Sum](https://leetcode.com/submissions/detail/43724806/)
 ,[Path Sum ii](https://leetcode.com/submissions/detail/43727560/)
 
-* information pass: bottom-up
+* information pass: bottom-up (watch out for recursive base is leaf node or null node)
 [Maximum Depth of Binary Tree](https://leetcode.com/submissions/detail/43517457/),
 [Minimum Depth of Binary Tree](https://leetcode.com/submissions/detail/43623294/)(different with maxDepth)
 [Binary Tree Paths](https://leetcode.com/submissions/detail/43815902/)
