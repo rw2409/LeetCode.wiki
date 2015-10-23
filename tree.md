@@ -16,6 +16,7 @@
 * Recover from Inorder and [Post-Order](https://leetcode.com/submissions/detail/43621301/) or [Pre-Order](https://leetcode.com/submissions/detail/43619306/), not necessarily BST. If BST, could leverage binary search to speedup
 * [Recover swapped notes](https://leetcode.com/submissions/detail/24312420/)
 * [Flatten Binary Tree to Linked List(connect after recursive calls)](https://leetcode.com/submissions/detail/43729931/)
+* [Kth Smallest Element in a BST](https://leetcode.com/submissions/detail/43821396/)
 
 ## Single Tree Recursive:
 * information pass: top-down
@@ -24,14 +25,19 @@
 ,[Path Sum ii](https://leetcode.com/submissions/detail/43727560/)
 
 * information pass: bottom-up (watch out for recursive base is leaf node or null node)
-[Maximum Depth of Binary Tree](https://leetcode.com/submissions/detail/43517457/),
-[Minimum Depth of Binary Tree](https://leetcode.com/submissions/detail/43623294/)(different with maxDepth)
-[Binary Tree Paths](https://leetcode.com/submissions/detail/43815902/)
+[Maximum Depth of Binary Tree](https://leetcode.com/submissions/detail/43517457/)
+,[Minimum Depth of Binary Tree](https://leetcode.com/submissions/detail/43623294/)(different with maxDepth)
+,[Binary Tree Paths](https://leetcode.com/submissions/detail/43815902/)
+,[Sum Root to Leaf Numbers](https://leetcode.com/submissions/detail/43824640/) (no naive simple recursive)
 
 * bottom-up: different left/right child tree
 [Unique Binary Search Trees](https://leetcode.com/submissions/detail/43518992/), 
-[Unique Binary Search Trees II](https://leetcode.com/submissions/detail/43521439/)
+[Unique Binary Search Trees II](https://leetcode.com/submissions/detail/43521439/),
 (Watch out for the copy behavior and case when n == 0 or 1)
+[Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/submissions/detail/43827770/)
+
+* bottom-up: MUST REDO
+[**Lowest Common Ancestor of a Binary Tree**](https://leetcode.com/submissions/detail/32963014/)(return value of the recursive function has actually changed!)
 
 ## Two-Tree Comparison:
 * Recursive--check for null root (single, both, none):
