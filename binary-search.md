@@ -10,3 +10,8 @@
 [Search in Rotated Sorted Array II](https://leetcode.com/submissions/detail/43948179/),
 [Find Minimum in Rotated Sorted Array](https://leetcode.com/submissions/detail/43953633/),
 [Find Minimum in Rotated Sorted Array II](https://leetcode.com/submissions/detail/43955006/),
+
+* Search Range in Sorted Array (maintain boundary during binary search)
+[Search Insert Position](https://leetcode.com/submissions/detail/43963269/),
+[Search for a Range](https://leetcode.com/submissions/detail/43964422/),
+[Search a 2D Matrix](https://leetcode.com/submissions/detail/43965956/)
