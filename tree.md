@@ -6,6 +6,7 @@
 1. [Path Sum: definition of path](https://leetcode.com/submissions/detail/43724806/)
 1. [Path Sum ii: order of parent/child nodes](https://leetcode.com/submissions/detail/43727560/)
 1. [Populating Next Right Pointers in Each Node](https://leetcode.com/submissions/detail/43731707/), [Populating Next Right Pointers in Each Node II](https://leetcode.com/submissions/detail/43733100/) worth redoing.
+1. [Count Complete Tree Nodes](https://leetcode.com/submissions/detail/43913103/) Algorithm and bug
 
 # Notes
 ## Tree Traversal
@@ -42,6 +43,7 @@
 [Unique Binary Search Trees II](https://leetcode.com/submissions/detail/43521439/),
 (Watch out for the copy behavior and case when n == 0 or 1)
 [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/submissions/detail/43827770/)
+[Count Complete Tree Nodes](https://leetcode.com/submissions/detail/43913103/)
 
 * bottom-up: Modification
 [Invert Binary Tree](https://leetcode.com/submissions/detail/43833971/)
