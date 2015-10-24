@@ -2,7 +2,7 @@
 [Problems](https://leetcode.com/tag/binary-search/)
 
 # Previous Bugs
-1. Word Search II: <https://leetcode.com/submissions/detail/43142719/> [Array Implementation ]
+1. Find Peak Element: <https://leetcode.com/submissions/detail/43961603/> [Infinite Loop]
 
 # Notes
 * Search in Rotated Sorted Array (branch based on array shape, How to deal with case when a[mid] == a[start]?) 
