@@ -5,5 +5,6 @@
 1. Word Search II: <https://leetcode.com/submissions/detail/43142719/> [Array Implementation ]
 
 # Notes
-* Use iterative implementation instead of recursive for plain matching: more efficient [Array Implementation more efficient]
-[Implement Trie (Prefix Tree)](https://leetcode.com/submissions/detail/43132154/)
+* Search in Rotated Sorted Array (How to deal with case when a[mid] == a[start]?) 
+[Search in Rotated Sorted Array](https://leetcode.com/submissions/detail/43948805/),
+[Search in Rotated Sorted Array II](https://leetcode.com/submissions/detail/43948179/)
