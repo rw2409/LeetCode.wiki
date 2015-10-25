@@ -15,3 +15,9 @@
 [Search Insert Position](https://leetcode.com/submissions/detail/43963269/),
 [Search for a Range](https://leetcode.com/submissions/detail/43964422/),
 [Search a 2D Matrix](https://leetcode.com/submissions/detail/43965956/)
+
+* Math-Operation using BinarySearch -- watch out for integer overflow
+[Divide Two Integers](https://leetcode.com/submissions/detail/44008031/),
+[Pow(x, n)](https://leetcode.com/submissions/detail/43967528/),
+[Sqrt(x)](https://leetcode.com/submissions/detail/44005853/)
+
