@@ -3,6 +3,7 @@
 
 # Previous Bugs
 1. Find Peak Element: <https://leetcode.com/submissions/detail/43961603/> [Infinite Loop]
+2. Dungeon Game: <https://leetcode.com/submissions/detail/44011202/> [Reverse Input Check]
 
 # Notes
 * Search in Rotated Sorted Array (branch based on array shape, How to deal with case when a[mid] == a[start]?) 
