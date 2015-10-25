@@ -5,5 +5,6 @@
 1. Word Search II: <https://leetcode.com/submissions/detail/43142719/> [Array Implementation ]
 
 # Notes
-* Use iterative implementation instead of recursive for plain matching: more efficient [Array Implementation more efficient]
-[Implement Trie (Prefix Tree)](https://leetcode.com/submissions/detail/43132154/)
+* [Majority Element](https://leetcode.com/submissions/detail/44050021/) [Special voting trick]
+* [Kth Largest Element in an Array](https://leetcode.com/submissions/detail/44052078/)[divide (ascend/descend to facilitate pivot and k, pivot in middle), heap, sort, bst]
+* [Different Ways to Add Parentheses](https://leetcode.com/submissions/detail/41518545/) [Traditional divide and conquer, similar with number of unique tree]
