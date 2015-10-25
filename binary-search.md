@@ -26,5 +26,5 @@
 [Minimum Size Subarray Sum](https://leetcode.com/submissions/detail/44013963/)
 
 * Practical non-standard BST 
-[First Bad Version](https://leetcode.com/submissions/detail/44015745/) [What if first one?]
+[First Bad Version](https://leetcode.com/submissions/detail/44015745/) [What if first one?],
 [Search a 2D Matrix II](https://leetcode.com/submissions/detail/44046727/) [2-D binary search]
