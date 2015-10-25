@@ -22,3 +22,8 @@
 [Pow(x, n)](https://leetcode.com/submissions/detail/43967528/),
 [Sqrt(x)](https://leetcode.com/submissions/detail/44005853/)
 
+* **TRY TO REDO WITH BINARY SEARCH**
+[Minimum Size Subarray Sum](https://leetcode.com/submissions/detail/44013963/)
+
+* Practical non-standard BST 
+[First Bad Version](https://leetcode.com/submissions/detail/44015745/) [What if first one?]
