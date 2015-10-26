@@ -3,6 +3,7 @@
 
 # Previous Bugs
 1. Word Search II: <https://leetcode.com/submissions/detail/43142719/> [Array Implementation ]
+1. Maximum Subarray: <https://leetcode.com/submissions/detail/44076485/> [Two pointers solution potential bugs, different with [Minimum Size Subarray Sum](https://leetcode.com/submissions/detail/44013963/).
 
 # Notes
 * [Majority Element](https://leetcode.com/submissions/detail/44050021/) [Special voting trick]
