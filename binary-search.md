@@ -25,7 +25,10 @@
 * **TRY TO REDO WITH BINARY SEARCH**
 [Minimum Size Subarray Sum](https://leetcode.com/submissions/detail/44013963/)
 
-* Practical non-standard BST 
+* Practical non-standard BinarySearch 
 [First Bad Version](https://leetcode.com/submissions/detail/44015745/) [What if first one?],
 [Search a 2D Matrix II](https://leetcode.com/submissions/detail/44046727/) [2-D binary search],
 [Find the Duplicate Number](https://leetcode.com/submissions/detail/44048887/)[what is mid-1 count range?]
+
+* Practical non-standard BinarySearch (continue)
+[Median of Two Sorted Arrays](https://leetcode.com/submissions/detail/44081006/)[sorted and then compare with sum of median sequence]
