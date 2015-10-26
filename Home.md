@@ -13,10 +13,10 @@
 ### [Divide and Conquer](https://github.com/rw2409/LeetCode/wiki/divide-and-conquer)
 
 ## Recursion and Optimization
-### Recursion
-### Greedy
-### Dynamic Programming
-### Backtracking
+### [Recursion](https://github.com/rw2409/LeetCode/wiki/recursion)
+### [Greedy](https://github.com/rw2409/LeetCode/wiki/greedy)
+### [Dynamic Programming](https://github.com/rw2409/LeetCode/wiki/dynamic-programming)
+### [Backtracking](https://github.com/rw2409/LeetCode/wiki/backtracking)
 
 ## Graph
 ### Graph
