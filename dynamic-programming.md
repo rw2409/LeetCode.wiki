@@ -2,9 +2,15 @@
 [Problems](https://leetcode.com/tag/dynamic-programming/)
 
 # Previous Bugs
-1. TBD: [Name](LINK) [**REDO?**]
+1. with optimized space reset the element first before any self-add (+=/ *=) operation.
+[Unique Paths](https://leetcode.com/submissions/detail/5631342/),
 
 # Notes
 * 1-D, limited look-back recursive relation, we can use constant length array for space optimization.
 [House Robber](https://leetcode.com/submissions/detail/44310441/)[Watch out do not mod input array during optimization],
 [Climbing Stairs](https://leetcode.com/submissions/detail/44311114/)
+
+* 2-D, limited look-back recursive relation, we can use 1D linear array for space optimization, but with optimized space reset the element first before any self-add (+=/ *=) operation.
+[Unique Paths](https://leetcode.com/submissions/detail/44313103/),
+[Unique Paths ii](https://leetcode.com/submissions/detail/44313785/)
+
