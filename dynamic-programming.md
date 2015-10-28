@@ -12,6 +12,10 @@
   1. [Climbing Stairs](https://leetcode.com/submissions/detail/44311114/)
   1. [Best Time to Buy and Sell Stock](https://leetcode.com/submissions/detail/44315620/)(DP problem of Max-Diff with previous minValue)
 
+1. 1-D, full range recursive relation, has to be linear space. Could be looking back or look-forward approach
+  1. [Perfect Squares](https://leetcode.com/submissions/detail/44323064/)
+  1. [Ugly Number II](https://leetcode.com/submissions/detail/42933514/) Optimization using separate queues or look-forward approach with a heap (**heap solution is in general appropriate for DP look-forward apporach**).
+
 1. 2-D, limited look-back recursive relation, we can use 1D linear array for space optimization, but with optimized space reset the element first before any self-add (+=/ *=) operation.
   1. [Unique Paths](https://leetcode.com/submissions/detail/44313103/),
   1. [Unique Paths ii](https://leetcode.com/submissions/detail/44313785/)
