@@ -5,6 +5,8 @@
 1. with optimized space reset the element first before any self-add (+=/ *=) operation.
 [Unique Paths](https://leetcode.com/submissions/detail/5631342/),
 
+2. Recursive relation is wrong: [Triangle](https://leetcode.com/submissions/detail/44422280/)
+
 # Notes
 1. 1-D, limited look-back recursive relation, we can use constant length array for space optimization.
   1. [House Robber](https://leetcode.com/submissions/detail/44310441/): Watch out do not mod input array during optimization
@@ -20,3 +22,6 @@
   1. [Unique Paths](https://leetcode.com/submissions/detail/44313103/),
   1. [Unique Paths ii](https://leetcode.com/submissions/detail/44313785/)
   1. [Minimum Path Sum](https://leetcode.com/submissions/detail/44319978/)
+
+1. 2-D problem but 1D look-back recursive relation, special structure so that we can reuse one array by reverse order 
+  1. [Triangle](https://leetcode.com/submissions/detail/44422280/)[has special structure so we can reuse the same array]
