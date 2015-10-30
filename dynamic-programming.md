@@ -6,14 +6,24 @@
 [Unique Paths](https://leetcode.com/submissions/detail/5631342/),
 2. Recursive relation is wrong: [Triangle](https://leetcode.com/submissions/detail/44422280/)
 3. [Decode Ways](https://leetcode.com/submissions/detail/44507219/) [Base case and valid str check: miss **training zero REDO** ]
+4. [Maximum Product Subarray](https://leetcode.com/submissions/detail/44516562/)[consider locMin, locMax as there is negative values]
+5. [Maximum Subarray](https://leetcode.com/submissions/detail/44517689/)[input empty array check wrong!! Did the reverse!!]
 
 
 # Notes
 1. 1-D, limited look-back recursive relation, we can use constant length array for space optimization.
   1. [House Robber](https://leetcode.com/submissions/detail/44310441/): Watch out do not mod input array during optimization
   1. [House Robber ii](https://leetcode.com/submissions/detail/44318305/): circle, split into two execution of linear version
+  1. [Maximum Subarray](https://leetcode.com/submissions/detail/44517717/): loc/glo solution linear time constant space
+  1. [Maximum Product Subarray](https://leetcode.com/submissions/detail/44516954/): The same as above
   1. [Climbing Stairs](https://leetcode.com/submissions/detail/44311114/)
   1. [Best Time to Buy and Sell Stock](https://leetcode.com/submissions/detail/44315620/)(DP problem of Max-Diff with previous minValue)
+
+1. 1-D, max/min problem, use loc/glo optimal correlation
+  1. [House Robber](https://leetcode.com/submissions/detail/44310441/): Watch out do not mod input array during optimization
+  1. [House Robber ii](https://leetcode.com/submissions/detail/44318305/): circle, split into two execution of linear version
+  1. [Maximum Subarray](https://leetcode.com/submissions/detail/44517717/): Two pointer, divide conquer solution available as well.
+  1. [Maximum Product Subarray](https://leetcode.com/submissions/detail/44516954/): 2D recursive relationship solution TLE.
 
 1. 1-D, full range recursive relation, has to be linear space. Could be looking back or look-forward approach
   1. [Perfect Squares](https://leetcode.com/submissions/detail/44323064/)
