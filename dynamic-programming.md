@@ -34,5 +34,7 @@
   1. [Unique Paths ii](https://leetcode.com/submissions/detail/44313785/)
   1. [Minimum Path Sum](https://leetcode.com/submissions/detail/44319978/)
 
+1. 2-D, limited look-back recursive relation, use a queue and double buffer to trim recursive call numbers and reduce full 2D scan. Watch out for implementation array access and keep track of valid length[Maximal Square](https://leetcode.com/submissions/detail/44512749/)
+
 1. 2-D problem but 1D look-back recursive relation, special structure so that we can reuse one array by reverse order 
   1. [Triangle](https://leetcode.com/submissions/detail/44422280/)[has special structure so we can reuse the same array]
