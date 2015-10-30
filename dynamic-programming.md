@@ -4,8 +4,9 @@
 # Previous Bugs
 1. with optimized space reset the element first before any self-add (+=/ *=) operation.
 [Unique Paths](https://leetcode.com/submissions/detail/5631342/),
-
 2. Recursive relation is wrong: [Triangle](https://leetcode.com/submissions/detail/44422280/)
+3. [Decode Ways](https://leetcode.com/submissions/detail/44507219/) [Base case and valid str check: miss **training zero REDO** ]
+
 
 # Notes
 1. 1-D, limited look-back recursive relation, we can use constant length array for space optimization.
