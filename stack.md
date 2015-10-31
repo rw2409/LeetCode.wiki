@@ -20,3 +20,6 @@
 * Reverse Polish expression ([Conversion Algorithm](http://csis.pace.edu/~wolf/CS122/infix-postfix.htm)) :
 [Convert infix to postfix: Basic Calculator](https://leetcode.com/submissions/detail/33287588/) 
 [Evaluate postfix: Evaluate Reverse Polish Notation](https://leetcode.com/submissions/detail/26422561/)
+
+* Parentheses problems:
+[Longest Valid Parentheses](https://leetcode.com/submissions/detail/44628669/) Stack solution to maintain unmatched characters, very similar with valid Parentheses problem. 1D DP solution exist as well.
