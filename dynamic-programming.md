@@ -24,6 +24,8 @@
   1. [House Robber ii](https://leetcode.com/submissions/detail/44318305/): circle, split into two execution of linear version
   1. [Maximum Subarray](https://leetcode.com/submissions/detail/44517717/): Two pointer, divide conquer solution available as well.
   1. [Maximum Product Subarray](https://leetcode.com/submissions/detail/44516954/): 2D recursive relationship solution TLE.
+  1. [Longest Valid Parentheses](https://leetcode.com/submissions/detail/44624850/): 2D recursive relationship solution TLE, 1D loc solution works but the relationship is very tricky. **REDO**
+
 
 1. 1-D, full range recursive relation, has to be linear space. Could be looking back or look-forward approach
   1. [Perfect Squares](https://leetcode.com/submissions/detail/44323064/)
