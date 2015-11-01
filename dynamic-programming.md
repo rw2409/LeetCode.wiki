@@ -44,6 +44,7 @@ loc/glo 2D recursive solution for all cases of k **REDO**
 1. 1-D, full range recursive relation, has to be linear space. Could be looking back or look-forward approach
   1. [Perfect Squares](https://leetcode.com/submissions/detail/44323064/)
   1. [Ugly Number II](https://leetcode.com/submissions/detail/42933514/) Optimization using separate queues or look-forward approach with a heap (**heap solution is in general appropriate for DP look-forward apporach**).
+  1. [Palindrome Partitioning II](https://leetcode.com/submissions/detail/44674756/): use reverse direction to facilitate calculation.
 
 1. 2-D, limited look-back recursive relation, we can use 1D linear array for space optimization, but with optimized space reset the element first before any self-add (+=/ *=) operation.
   1. [Unique Paths](https://leetcode.com/submissions/detail/44313103/),
@@ -59,6 +60,7 @@ loc/glo 2D recursive solution for all cases of k **REDO**
   1. [Interleaving String](https://leetcode.com/submissions/detail/44663972/): left or right
   1. [Distinct Subsequences](https://leetcode.com/submissions/detail/44669411/): recursive check out-of-boundary
   1. [Scramble String](https://leetcode.com/submissions/detail/44667309/): return value table indexing
+  1. [Palindrome Partitioning II](https://leetcode.com/submissions/detail/44674756/): tabling palindrome indexes
 
 1. 2-D, limited look-back recursive relation, use a queue and double buffer to trim recursive call numbers and reduce full 2D scan. Watch out for implementation array access and keep track of valid length[Maximal Square](https://leetcode.com/submissions/detail/44512749/)
 
