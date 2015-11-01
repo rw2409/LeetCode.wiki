@@ -1,6 +1,14 @@
 # Problem List
 [Problems](https://leetcode.com/tag/dynamic-programming/)
 
+# Watch out for:
+1. Input Check direction
+1. Table size: boundary size
+2. Indexing: start/end
+3. Indexing condition range: array out of boundary
+4. Special Return Value(empty, first or last), return value index
+
+
 # Previous Bugs
 1. with optimized space reset the element first before any self-add (+=/ *=) operation.
 [Unique Paths](https://leetcode.com/submissions/detail/5631342/),
