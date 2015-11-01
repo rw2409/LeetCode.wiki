@@ -39,6 +39,7 @@ loc/glo 2D recursive solution for all cases of k **REDO**
   1. [Unique Paths](https://leetcode.com/submissions/detail/44313103/),
   1. [Unique Paths ii](https://leetcode.com/submissions/detail/44313785/)
   1. [Minimum Path Sum](https://leetcode.com/submissions/detail/44319978/)
+  1. [Edit Distance](https://leetcode.com/submissions/detail/44661213/): add, remove, replace(equal or not)
 
 1. 2-D, limited look-back recursive relation, use a queue and double buffer to trim recursive call numbers and reduce full 2D scan. Watch out for implementation array access and keep track of valid length[Maximal Square](https://leetcode.com/submissions/detail/44512749/)
 
