@@ -61,8 +61,11 @@ loc/glo 2D recursive solution for all cases of k **REDO**
   1. [Distinct Subsequences](https://leetcode.com/submissions/detail/44669411/): recursive check out-of-boundary
   1. [Scramble String](https://leetcode.com/submissions/detail/44667309/): return value table indexing
   1. [Palindrome Partitioning II](https://leetcode.com/submissions/detail/44674756/): tabling palindrome indexes
+  1. [Word Break II](https://leetcode.com/submissions/detail/44679631/): tabling and accessing all under valid range control, (i,j) follows substring indexing convention.
 
 1. 2-D, limited look-back recursive relation, use a queue and double buffer to trim recursive call numbers and reduce full 2D scan. Watch out for implementation array access and keep track of valid length[Maximal Square](https://leetcode.com/submissions/detail/44512749/)
 
 1. 2-D problem but 1D look-back recursive relation, special structure so that we can reuse one array by reverse order 
   1. [Triangle](https://leetcode.com/submissions/detail/44422280/)[has special structure so we can reuse the same array]
+
+1. [Word Break II](https://leetcode.com/submissions/detail/44679631/): dp and backtracking combo
