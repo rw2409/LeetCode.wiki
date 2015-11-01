@@ -17,6 +17,8 @@
 4. [Maximum Product Subarray](https://leetcode.com/submissions/detail/44516562/)[consider locMin, locMax as there is negative values]
 5. [Maximum Subarray](https://leetcode.com/submissions/detail/44517689/)[input empty array check wrong!! Did the reverse!!]
 6. [Interleaving String](https://leetcode.com/submissions/detail/44663972/):Indexing two strings with a third string, len: n, array: n+1, loop: i = 0...n, access str.at(i-1), (i,j) starting(0,0) and ends (m,n)
+7. [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/): recursive check out-of-boundary **fix link**
+8. [Scramble String](https://leetcode.com/problems/scramble-string/): return value table indexing **fix link**
 
 # Notes
 1. 1-D, limited look-back recursive relation, we can use constant length array for space optimization.
@@ -49,6 +51,14 @@ loc/glo 2D recursive solution for all cases of k **REDO**
   1. [Minimum Path Sum](https://leetcode.com/submissions/detail/44319978/)
   1. [Edit Distance](https://leetcode.com/submissions/detail/44661213/): add, remove, replace(equal or not)
   1. [Interleaving String](https://leetcode.com/submissions/detail/44663972/): left or right
+  1. [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/): recursive check out-of-boundary **fix link**
+  1. [Scramble String](https://leetcode.com/problems/scramble-string/): return value table indexing **fix link**
+
+1. Two String related question: 2D recursive relationship, build table using size of the string as base condition is empty strings. Accessing values will be index-1, return value will need to use length as well. Watch out for loop condition and recursive relationship condition 
+  1. [Edit Distance](https://leetcode.com/submissions/detail/44661213/): add, remove, replace(equal or not)
+  1. [Interleaving String](https://leetcode.com/submissions/detail/44663972/): left or right
+  1. [Distinct Subsequences](https://leetcode.com/problems/distinct-subsequences/): recursive check out-of-boundary **fix link**
+  1. [Scramble String](https://leetcode.com/problems/scramble-string/): return value table indexing **fix link**
 
 1. 2-D, limited look-back recursive relation, use a queue and double buffer to trim recursive call numbers and reduce full 2D scan. Watch out for implementation array access and keep track of valid length[Maximal Square](https://leetcode.com/submissions/detail/44512749/)
 
