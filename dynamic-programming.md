@@ -19,6 +19,7 @@
 6. [Interleaving String](https://leetcode.com/submissions/detail/44663972/):Indexing two strings with a third string, len: n, array: n+1, loop: i = 0...n, access str.at(i-1), (i,j) starting(0,0) and ends (m,n)
 7. [Distinct Subsequences](https://leetcode.com/submissions/detail/44669411/): recursive check out-of-boundary
 8. [Scramble String](https://leetcode.com/submissions/detail/44667309/): return value table indexing
+9. [Regular Expression Matching](https://leetcode.com/submissions/detail/44718871/): empty string matches non-empty pattern!!! not only non-empty strings
 
 # Notes
 1. 1-D, limited look-back recursive relation, we can use constant length array for space optimization.
@@ -62,6 +63,9 @@ loc/glo 2D recursive solution for all cases of k **REDO**
   1. [Scramble String](https://leetcode.com/submissions/detail/44667309/): return value table indexing
   1. [Palindrome Partitioning II](https://leetcode.com/submissions/detail/44674756/): tabling palindrome indexes
   1. [Word Break II](https://leetcode.com/submissions/detail/44679631/): tabling and accessing all under valid range control, (i,j) follows substring indexing convention.
+  1. [Regular Expression Matching](https://leetcode.com/submissions/detail/44718871/): condition branching; complex recursive relationship
+  1. [Wildcard Matching](https://leetcode.com/submissions/detail/44721144/): condition branching
+
 
 1. 2-D, limited look-back recursive relation, use a queue and double buffer to trim recursive call numbers and reduce full 2D scan. Watch out for implementation array access and keep track of valid length[Maximal Square](https://leetcode.com/submissions/detail/44512749/)
 
@@ -69,3 +73,7 @@ loc/glo 2D recursive solution for all cases of k **REDO**
   1. [Triangle](https://leetcode.com/submissions/detail/44422280/)[has special structure so we can reuse the same array]
 
 1. [Word Break II](https://leetcode.com/submissions/detail/44679631/): dp and backtracking combo
+
+1. Expression matching: recursive to smaller pattern string to match **REDO**
+  1. [Regular Expression Matching](https://leetcode.com/submissions/detail/44718871/): condition branching; complex recursive relationship
+  1. [Wildcard Matching](https://leetcode.com/submissions/detail/44721144/): condition branching
