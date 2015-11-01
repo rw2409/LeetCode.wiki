@@ -19,13 +19,17 @@
   1. [Climbing Stairs](https://leetcode.com/submissions/detail/44311114/)
   1. [Best Time to Buy and Sell Stock](https://leetcode.com/submissions/detail/44315620/)(DP problem of Max-Diff with previous minValue)
 
-1. 1-D, max/min problem, use loc/glo optimal correlation
+1. 1-D/2-D, max/min problem, use loc/glo optimal correlation
   1. [House Robber](https://leetcode.com/submissions/detail/44310441/): Watch out do not mod input array during optimization
   1. [House Robber ii](https://leetcode.com/submissions/detail/44318305/): circle, split into two execution of linear version
   1. [Maximum Subarray](https://leetcode.com/submissions/detail/44517717/): Two pointer, divide conquer solution available as well.
   1. [Maximum Product Subarray](https://leetcode.com/submissions/detail/44516954/): 2D recursive relationship solution TLE.
   1. [Longest Valid Parentheses](https://leetcode.com/submissions/detail/44624850/): 2D recursive relationship solution TLE, 1D loc solution works but the relationship is very tricky. **REDO**
-
+  1. [Best Time to Buy and Sell Stock IV](https://leetcode.com/submissions/detail/44655488/): 
+loc/glo 2D recursive solution for all cases of k **REDO**
+     1. [k = 1 : Best Time to Buy and Sell Stock I](https://leetcode.com/submissions/detail/44315620/)
+     1. [k = Infinity: Best Time to Buy and Sell Stock II](https://leetcode.com/submissions/detail/23615217/)
+     1. [k = 2: Best Time to Buy and Sell Stock III](https://leetcode.com/submissions/detail/44655973/)
 
 1. 1-D, full range recursive relation, has to be linear space. Could be looking back or look-forward approach
   1. [Perfect Squares](https://leetcode.com/submissions/detail/44323064/)
