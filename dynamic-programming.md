@@ -8,7 +8,7 @@
 3. [Decode Ways](https://leetcode.com/submissions/detail/44507219/) [Base case and valid str check: miss **training zero REDO** ]
 4. [Maximum Product Subarray](https://leetcode.com/submissions/detail/44516562/)[consider locMin, locMax as there is negative values]
 5. [Maximum Subarray](https://leetcode.com/submissions/detail/44517689/)[input empty array check wrong!! Did the reverse!!]
-
+6. [Interleaving String](https://leetcode.com/submissions/detail/44663972/):Indexing two strings with a third string, len: n, array: n+1, loop: i = 0...n, access str.at(i-1), (i,j) starting(0,0) and ends (m,n)
 
 # Notes
 1. 1-D, limited look-back recursive relation, we can use constant length array for space optimization.
