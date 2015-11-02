@@ -13,10 +13,16 @@
   3.  [Permutations](https://leetcode.com/submissions/detail/44731252/):Be careful about base condition empty input, and digits maps to no character.
   4.  [Permutations II](https://leetcode.com/submissions/detail/44733171/):Reduce duplicates: using set to filter.
 
-2. [Permutation Sequence](https://leetcode.com/submissions/detail/44771893/): find sequence number using mod by permutation size.
+2. Combination Sum: Sort candidates, check target 0, and subCandidate size; input target 0 and recursive target 0 is different! **Worth REDO**
+  1.  [Combination Sum](https://leetcode.com/submissions/detail/44759505/): less candidates and/or smaller target
+  2.  [Combination Sum II](https://leetcode.com/submissions/detail/44762781/): less candidate or smaller target 
+  3.  [Combination Sum III](https://leetcode.com/submissions/detail/44767089/): less candidate or smaller target and also check size of k 
 
 3. Chess board Problems:
   1.  [Sudoku Solver](https://leetcode.com/submissions/detail/43310723/): as there is only one solution therefore we can use a second boolean recursive function to recursively place solution.
   2.  [N-Queens](https://leetcode.com/submissions/detail/44738996/): use returned board positions to aggregate sub solutions: when row number is last line build empty of list.
   3.  [N-Queens II](https://leetcode.com/submissions/detail/44738692/): use returned int to aggregate sub solutions: when row number is last line return 1.
+
+4. [Permutation Sequence](https://leetcode.com/submissions/detail/44771893/): find sequence number using mod by permutation size.
+
   
