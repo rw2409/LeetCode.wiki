@@ -13,4 +13,6 @@
   3.  [Permutations](https://leetcode.com/submissions/detail/44731252/):Be careful about base condition empty input, and digits maps to no character.
   4.  [Permutations II](https://leetcode.com/submissions/detail/44733171/):Reduce duplicates: using set to filter.
 
-1. [Permutation Sequence](https://leetcode.com/submissions/detail/44771893/): find sequence number using mod by permutation size.
+2. [Permutation Sequence](https://leetcode.com/submissions/detail/44771893/): find sequence number using mod by permutation size.
+
+3. [Sudoku Solver](https://leetcode.com/submissions/detail/43310723/): as there is only one solution therefore we can use a second boolean recursive function to recursively place solution.
