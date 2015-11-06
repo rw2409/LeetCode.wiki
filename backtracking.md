@@ -15,6 +15,7 @@
   5.  [Subsets](https://leetcode.com/submissions/detail/44873968/):Be careful about base condition V.S empty input.
   6.  [Subsets II](https://leetcode.com/submissions/detail/44874208/):Reduce duplicates: using set to filter.
   7.  [Combinations](https://leetcode.com/submissions/detail/44872782/): Be careful about base condition V.S empty input; Uses base function and Rec function.
+  8.  [Restore IP Addresses](https://leetcode.com/submissions/detail/44882060/): Recursive based on split point. Recursive to next level only when current split is valid.
 
 2. Combination Sum: Sort candidates, check target 0, and subCandidate size; input target 0 and recursive target 0 is different! **Worth REDO**
   1.  [Combination Sum](https://leetcode.com/submissions/detail/44759505/): less candidates and/or smaller target
