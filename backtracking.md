@@ -10,8 +10,10 @@
 1. Bigger problem built on top of smaller problem using return value.
   1.  [Generate Parentheses](https://leetcode.com/submissions/detail/44727517/):[left/right sub different, merge and build on top]
   2.  [Letter Combinations of a Phone Number](https://leetcode.com/submissions/detail/44725921/):Be careful about base condition empty input, and digits maps to no character.
-  3.  [Permutations](https://leetcode.com/submissions/detail/44731252/):Be careful about base condition empty input, and digits maps to no character.
+  3.  [Permutations](https://leetcode.com/submissions/detail/44731252/):Be careful about base condition V.S empty input.
   4.  [Permutations II](https://leetcode.com/submissions/detail/44733171/):Reduce duplicates: using set to filter.
+  5.  [Subsets](https://leetcode.com/submissions/detail/44873968/):Be careful about base condition V.S empty input.
+  6.  [Subsets II](https://leetcode.com/submissions/detail/44874208/):Reduce duplicates: using set to filter.
 
 2. Combination Sum: Sort candidates, check target 0, and subCandidate size; input target 0 and recursive target 0 is different! **Worth REDO**
   1.  [Combination Sum](https://leetcode.com/submissions/detail/44759505/): less candidates and/or smaller target
