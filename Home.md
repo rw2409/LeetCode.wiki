@@ -19,21 +19,21 @@
 ### [Backtracking](https://github.com/rw2409/LeetCode/wiki/backtracking)
 
 ## Graph
-### Graph
-### Topological Sort
-### Depth-first Search
-### Breadth-first Search
-### Union Find
+### [Graph](https://github.com/rw2409/LeetCode/wiki/graph)
+### [Topological Sort](https://github.com/rw2409/LeetCode/wiki/toplogical-sort)
+### [Depth-first Search](https://github.com/rw2409/LeetCode/wiki/depth-first-search)
+### [Breadth-first Search](https://github.com/rw2409/LeetCode/wiki/breadth-first-search)
+### [Union Find](https://github.com/rw2409/LeetCode/wiki/union-find)
 
 ## String and Arrays
-### Two Pointers
-### Sort
-### String
-### Array
+### [Two Pointers](https://github.com/rw2409/LeetCode/wiki/two-pointers)
+### [Sort](https://github.com/rw2409/LeetCode/wiki/sort)
+### [String](https://github.com/rw2409/LeetCode/wiki/string)
+### [Array](https://github.com/rw2409/LeetCode/wiki/array)
 
-## Tricks and Math
-### Math
-### Bit Manipulation
+## Tricks and Math]
+### [Math](https://github.com/rw2409/LeetCode/wiki/math)
+### [Bit Manipulation](https://github.com/rw2409/LeetCode/wiki/bit-manipulation)
 
 ## Design
-### Design
+### [Design](https://github.com/rw2409/LeetCode/wiki/design)
