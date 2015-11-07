@@ -2,7 +2,9 @@
 [Problems](https://leetcode.com/tag/topological-sort/)
 
 # Previous Bugs
-1. N^2 solution TLE: [Gas Station](https://leetcode.com/submissions/detail/44209419/) [**Linear Solution REDO**]
+1. TBD: [TBD](https://leetcode.com/submissions/detail/44209419/) [**TBD**]
 
 # Notes
-* [Candy](https://leetcode.com/submissions/detail/44205147/)[O(N) Solution using two pass, why make sense?]
+1.  Topological Sort: in fact is to identifies sources and then BFS
+  1.  [Course Schedule I](https://leetcode.com/submissions/detail/45281857/)[check set size]
+  2.  [Course Schedule II](https://leetcode.com/submissions/detail/45283665/)[use one additional list]
