@@ -2,7 +2,7 @@
 [Problems](https://leetcode.com/tag/union-find/)
 
 # Previous Bugs
-1. N^2 solution TLE: [Gas Station](https://leetcode.com/submissions/detail/44209419/) [**Linear Solution REDO**]
+1. See BSF page for previous bugs
 
 # Notes
-* [Candy](https://leetcode.com/submissions/detail/44205147/)[O(N) Solution using two pass, why make sense?]
+* [Union/Find (Disjoint Set)](http://www.cs.cornell.edu/~wdtseng/icpc/notes/graph_part4.pdf)
