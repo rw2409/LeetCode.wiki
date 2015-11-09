@@ -7,6 +7,7 @@
 3. [Number of 1 Bits](https://leetcode.com/submissions/detail/45423015/): 
 4. [Reverse Bits](https://leetcode.com/submissions/detail/45423863/): good for do ret shift first; Integer.SIZE
 5. [Repeated DNA Sequences](https://leetcode.com/submissions/detail/45426264/): index start/end, **duplicated results**!!!
+6. [Bitwise AND of Numbers Range](https://leetcode.com/submissions/detail/45431973/): use end to trade back to non zero start of range for each bit; how to generate leading 0xffff*; use bit-1 to add trailing 1s to the right of current bit  **REDO**!!!
 
 
 # Notes
