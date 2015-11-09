@@ -31,7 +31,7 @@
 ### [String](https://github.com/rw2409/LeetCode/wiki/string)
 ### [Array](https://github.com/rw2409/LeetCode/wiki/array)
 
-## Tricks and Math]
+## Tricks and Math
 ### [Math](https://github.com/rw2409/LeetCode/wiki/math)
 ### [Bit Manipulation](https://github.com/rw2409/LeetCode/wiki/bit-manipulation)
 
