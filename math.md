@@ -5,4 +5,17 @@
 1. See BSF page for previous bugs
 
 # Notes
-* [Union/Find (Disjoint Set)](http://www.cs.cornell.edu/~wdtseng/icpc/notes/graph_part4.pdf)
+1.  Same DataType value change: watch out for overflow, can use bigger data type say Long
+  1.  [Reverse Integer](https://leetcode.com/submissions/detail/45521089/)
+  2.  [Palindrome Number](https://leetcode.com/submissions/detail/45522797/): requirements for neg? can test itself with its reverse
+
+2.  [String to Integer (atoi)](https://leetcode.com/submissions/detail/45527016/) String to data type: watch out for overflow, can **NOT** use bigger data type as it might overflow as well. We should be able to break once exceeds integer_max * 10.
+  1.  Watch out for overflow
+  2.  trailing prefix/postfix of digits
+  3.  optional sign
+  4.  empty string
+  5.  In each check above, make sure not exceeding the length; could be separate loops to do checks above; good to ret *= 10 first in each iteration
+
+3.  Roman & Integer conversion
+  1.  [Roman to Integer](https://leetcode.com/submissions/detail/45530198/): check for each char if its value is smaller than its next (if exists), use +1/-1
+  2.  [Integer to Roman](https://leetcode.com/submissions/detail/45532542/): use mod = 10^n to get each decimal value, for [4,9] and the rest use different behavior; make sure to update mod and int num correctly and keep track of how many chars mapped to mod needs to be appended.
