@@ -2,7 +2,8 @@
 [Problems](https://leetcode.com/tag/math/)
 
 # Previous Bugs
-1. See BSF page for previous bugs
+1.  [Plus One](https://leetcode.com/submissions/detail/45618509/): reset value at each iteration
+2.  
 
 # Notes
 1.  Same DataType value change: watch out for overflow, can use bigger data type say Long
@@ -19,3 +20,8 @@
 3.  Roman & Integer conversion
   1.  [Roman to Integer](https://leetcode.com/submissions/detail/45530198/): check for each char if its value is smaller than its next (if exists), use +1/-1
   2.  [Integer to Roman](https://leetcode.com/submissions/detail/45532542/): use mod = 10^n to get each decimal value, for [4,9] and the rest use different behavior; make sure to update mod and int num correctly and keep track of how many chars mapped to mod needs to be appended.
+
+4.  String/List addition: from right to left, if any of left/right/carry is not empty, iteratively add to front of list (remember to reset value each iteration but maintains carry); finally convert list to string
+  1.  [Plus One](https://leetcode.com/submissions/detail/45618509/)
+  2.  [Add Binary](https://leetcode.com/submissions/detail/45620393/)
+  3.  [Add Two Numbers](https://leetcode.com/submissions/detail/42327108/)
