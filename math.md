@@ -25,3 +25,4 @@
   1.  [Plus One](https://leetcode.com/submissions/detail/45618509/)
   2.  [Add Binary](https://leetcode.com/submissions/detail/45620393/)
   3.  [Add Two Numbers](https://leetcode.com/submissions/detail/42327108/)
+  4.  [Multiply Strings](https://leetcode.com/submissions/detail/45626326/): **carry > 0** instead of >=
