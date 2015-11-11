@@ -1,8 +1,6 @@
 # Problem List
 [Problems](https://leetcode.com/tag/math/)
 
-# **In general if you ever need to do +/-/* or any operation on integer or any datatype, be aware of possible overflows.**
-
 # Previous Bugs
 1.  [Plus One](https://leetcode.com/submissions/detail/45618509/): reset value at each iteration
 2.  [Happy Number](https://leetcode.com/problems/happy-number/) **REDO**
@@ -29,3 +27,5 @@
   2.  [Add Binary](https://leetcode.com/submissions/detail/45620393/)
   3.  [Add Two Numbers](https://leetcode.com/submissions/detail/42327108/)
   4.  [Multiply Strings](https://leetcode.com/submissions/detail/45626326/): **carry > 0** instead of >=
+
+_In general if you ever need to do +/-/* or any operation on integer or any datatype, be aware of possible overflows._
