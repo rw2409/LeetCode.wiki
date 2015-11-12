@@ -4,6 +4,7 @@
 # Previous Bugs
 1.  [Plus One](https://leetcode.com/submissions/detail/45618509/): reset value at each iteration
 2.  [Happy Number](https://leetcode.com/problems/happy-number/) **REDO**
+3.  [Rectangle Area](https://leetcode.com/submissions/detail/45719657/) **REDO**
 
 # Notes
 1.  Same DataType value change: watch out for overflow, can use bigger data type say Long
