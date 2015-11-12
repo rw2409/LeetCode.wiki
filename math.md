@@ -5,12 +5,14 @@
 1.  [Plus One](https://leetcode.com/submissions/detail/45618509/): reset value at each iteration
 2.  [Happy Number](https://leetcode.com/problems/happy-number/) **REDO**
 3.  [Rectangle Area](https://leetcode.com/submissions/detail/45719657/) **REDO**
+4.  [Factorial Trailing Zeroes](https://leetcode.com/submissions/detail/45721975/): Overflow
 
 # Notes
 1.  Same DataType value change: watch out for overflow, can use bigger data type say Long
   1.  [Reverse Integer](https://leetcode.com/submissions/detail/45521089/)
   2.  [Palindrome Number](https://leetcode.com/submissions/detail/45522797/): requirements for neg? can test itself with its reverse
   3.  [Happy Number](https://leetcode.com/submissions/detail/30798051/): overflow caused by square.
+  4.  [Factorial Trailing Zeroes](https://leetcode.com/submissions/detail/45721975/) overflows by multiplication
 
 2.  [String to Integer (atoi)](https://leetcode.com/submissions/detail/45527016/) String to data type: watch out for overflow, can **NOT** use bigger data type as it might overflow as well. We should be able to break once exceeds integer_max * 10.
   1.  Watch out for overflow
