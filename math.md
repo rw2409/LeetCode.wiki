@@ -6,6 +6,7 @@
 2.  [Happy Number](https://leetcode.com/problems/happy-number/) **REDO**
 3.  [Rectangle Area](https://leetcode.com/submissions/detail/45719657/) **REDO**
 4.  [Factorial Trailing Zeroes](https://leetcode.com/submissions/detail/45721975/): Overflow
+5.  [Count Primes](https://leetcode.com/submissions/detail/45726660/): should not multiply only primes, mod with primes by not multiply by only primes.
 
 # Notes
 1.  Same DataType value change: watch out for overflow, can use bigger data type say Long
