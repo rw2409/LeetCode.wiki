@@ -36,5 +36,7 @@
 
 5.  Excel problems: [Excel Sheet Column Title](https://leetcode.com/submissions/detail/45816666/) and [Excel Sheet Column Number](https://leetcode.com/submissions/detail/45812573/)
 
+6.  [Add Digits](https://leetcode.com/submissions/detail/41529403/) check all inputs from 0 to k
+
 
 _In general if you ever need to do +/-/* or any operation on integer or any datatype, be aware of possible overflows._
