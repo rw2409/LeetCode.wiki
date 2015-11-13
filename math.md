@@ -9,6 +9,7 @@
 5.  [Count Primes](https://leetcode.com/submissions/detail/45726660/): should not multiply only primes, mod with primes by not multiply by only primes.
 6.  [Number of Digit One](https://leetcode.com/submissions/detail/45732494/): **REDO**: do not over complicate it.
 7.  [Excel Sheet Column Title](https://leetcode.com/submissions/detail/45816666/): **REDO**: rewrite values using the representation with 26
+8.  [Integer to English Words](https://leetcode.com/submissions/detail/45824419/): block may contains empty string which can cause extra spaces. Use Collectors.joinning() to join strings.
 
 # Notes
 1.  Same DataType value change: watch out for overflow, can use bigger data type say Long
