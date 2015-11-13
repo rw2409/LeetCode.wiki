@@ -8,6 +8,7 @@
 4.  [Factorial Trailing Zeroes](https://leetcode.com/submissions/detail/45721975/): Overflow
 5.  [Count Primes](https://leetcode.com/submissions/detail/45726660/): should not multiply only primes, mod with primes by not multiply by only primes.
 6.  [Number of Digit One](https://leetcode.com/submissions/detail/45732494/): **REDO**: do not over complicate it.
+7.  [Excel Sheet Column Title](https://leetcode.com/submissions/detail/45816666/): **REDO**: rewrite values using the representation with 26
 
 # Notes
 1.  Same DataType value change: watch out for overflow, can use bigger data type say Long
@@ -32,5 +33,8 @@
   2.  [Add Binary](https://leetcode.com/submissions/detail/45620393/)
   3.  [Add Two Numbers](https://leetcode.com/submissions/detail/42327108/)
   4.  [Multiply Strings](https://leetcode.com/submissions/detail/45626326/): **carry > 0** instead of >=
+
+5.  Excel problems: [Excel Sheet Column Title](https://leetcode.com/submissions/detail/45816666/) and [Excel Sheet Column Number](https://leetcode.com/submissions/detail/45812573/)
+
 
 _In general if you ever need to do +/-/* or any operation on integer or any datatype, be aware of possible overflows._
