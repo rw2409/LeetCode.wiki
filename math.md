@@ -38,5 +38,6 @@
 
 6.  [Add Digits](https://leetcode.com/submissions/detail/41529403/) check all inputs from 0 to k
 
+7.  IGNORED: [Basic Calculator](https://leetcode.com/submissions/detail/33287588/); [Valid Number](https://leetcode.com/problems/valid-number/)
 
 _In general if you ever need to do +/-/* or any operation on integer or any datatype, be aware of possible overflows._
