@@ -2,7 +2,7 @@
 [Problems](https://leetcode.com/tag/sort/)
 
 # Previous Bugs
-1. See BSF page for previous bugs
+1. [Insert Interval](https://leetcode.com/submissions/detail/26888753/) **REDO**
 
 # Notes
-* [Union/Find (Disjoint Set)](http://www.cs.cornell.edu/~wdtseng/icpc/notes/graph_part4.pdf)
+* Interval problems: [Insert Interval](https://leetcode.com/submissions/detail/26888753/); [Merge Intervals](https://leetcode.com/submissions/detail/45896048/): keep in mind on overlap function: make sure test left/right which is greater.
