@@ -24,3 +24,8 @@
 5.  Palindrome Problems:
   1.  [Valid Palindrome](https://leetcode.com/submissions/detail/45981674/): **MEETING Pointers**
   2.  [Palindrome Linked List](https://leetcode.com/submissions/detail/45987759/): check length + (reverse only small half)  **Reverse + COMPARE Pointers**
+
+6.  **Fast/Slow** Pointers:
+  1.  [Remove Nth Node From End of List](https://leetcode.com/submissions/detail/46008529/):to maintain distance k
+  2.  [Linked List Cycle](https://leetcode.com/submissions/detail/46009400/): to detect cycle
+  3.  [Better implementation of Linked List Cycle II](https://leetcode.com/submissions/detail/42667556/): check if fast pointer null instead of fast/slow equality
