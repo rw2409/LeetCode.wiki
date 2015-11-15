@@ -18,3 +18,5 @@
 * [Word Pattern](https://leetcode.com/problems/word-pattern/) and [Isomorphic Strings](https://leetcode.com/problems/isomorphic-strings/) same problem: Map + Set + length match
 * [H-Index-unsorted-sol1](https://leetcode.com/submissions/detail/43415455/), see H-Index2 for binary search on sorted input solution
 * [Fraction to Recurring Decimal](https://leetcode.com/submissions/detail/43420188/) Emulating dividing
+* When dealing with Anagrams, try to sort words first, typically will make code easier:
+   [Valid Anagram](https://leetcode.com/submissions/detail/41419770/), [Group Anagrams](https://leetcode.com/submissions/detail/43304171/)
