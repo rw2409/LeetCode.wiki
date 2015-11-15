@@ -7,8 +7,8 @@
 1. Reverse Nodes in k-Group: <https://leetcode.com/submissions/detail/42599726/> [Recursion || iterative]
 1. Rotate List: <https://leetcode.com/submissions/detail/42603511/>
 1. Remove Duplicates from Sorted List: <https://leetcode.com/submissions/detail/42606974/>
-1. Palindrome Linked List:(https://leetcode.com/submissions/detail/42626618/) [linear time, constant space?]
-  1.    [Good Implementation](https://leetcode.com/submissions/detail/45987759/): check length + (reverse only small half)  **Keep track of how many reversed, need to skip one or not**
+1. [Palindrome Linked List](https://leetcode.com/submissions/detail/42626618/) [linear time, constant space?]
+  1.    [Good Implementation](https://leetcode.com/submissions/detail/45987759/): check length + (reverse only small half)  **Keep track of how many reversed, need to skip one or not, easy to follow the loop**
 1. Convert Sorted List to Binary Search Tree: <https://leetcode.com/submissions/detail/42628339/>
 1. Sort List: <https://leetcode.com/submissions/detail/42678129/> **DOUBLE BUG**
 
