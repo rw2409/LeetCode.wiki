@@ -9,7 +9,7 @@
 1. Remove Duplicates from Sorted List: <https://leetcode.com/submissions/detail/42606974/>
 1. Palindrome Linked List: <https://leetcode.com/submissions/detail/42626618/> [linear time, constant space?]
 1. Convert Sorted List to Binary Search Tree: <https://leetcode.com/submissions/detail/42628339/>
-1. Sort List: <https://leetcode.com/submissions/detail/42678129/>
+1. Sort List: <https://leetcode.com/submissions/detail/42678129/> **DOUBLE BUG**
 
 # Notes
 * Create a [Dummy Header](https://github.com/rw2409/LeetCode/blob/master/algo/src/wr/leetcode/algo/add_two_numbers/Solution.java#L11) (with two pointers helper and ret, helper moves as list is being appended); When a problem involves removal/modification, head to list could be changed, therefore always need a dummy head. Be aware of the difference using dummy header to add new node in sequence or reverse sequence.
