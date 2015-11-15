@@ -3,6 +3,8 @@
 
 # Previous Bugs
 1. [Valid Palindrome](https://leetcode.com/submissions/detail/45981674/): always break from loop!**MEETING**
+2. [4Sum](https://leetcode.com/submissions/detail/45986329/): FORGOT to sort.
+
 
 # Notes
 1.  [Container With Most Water](https://leetcode.com/submissions/detail/45979704/): **why two pointers work?** Because the shorter edge will never possibly be part of a Max(it's already smaller than current), so it's always safe to discard it.**MEETING**
@@ -11,4 +13,9 @@
   1.  [Sort Colors](https://leetcode.com/submissions/detail/45945610/): use two pointers to track boundary of red/blue, swap. Applicable only to 3 colors.**FAST/SLOW**
   2.  [Move Zeroes](https://leetcode.com/submissions/detail/45982652/): use pointers as boundary **FAST/SLOW**
 
-3. [Implement strStr()](https://leetcode.com/submissions/detail/45983932/): simple word for word match, use pointers as matched boundary **FAST/SLOW**
+3.  [Implement strStr()](https://leetcode.com/submissions/detail/45983932/): simple word for word match, use pointers as matched boundary **FAST/SLOW**
+
+4.  X-Sum problem [sort + tow pointer Meet + subRangeRecursive + set to remove duplicates] **MEET pointers, this is faster, easier and more flexible than hashtable solution**
+  1.  [3Sum](https://leetcode.com/submissions/detail/45985285/): use set to remove duplicates, correct subArray
+  2.  [4Sum](https://leetcode.com/submissions/detail/45986329/): double nested loop of the above
+  3.  [3Sum Closest](https://leetcode.com/submissions/detail/45985809/): keep track of minDiff (in terms of abs value)
