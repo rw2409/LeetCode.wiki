@@ -11,7 +11,7 @@
   1.  [Container With Most Water](https://leetcode.com/submissions/detail/45979704/): **why two pointers work?** Because the shorter edge will never possibly be part of a Max(it's already smaller than current), so it's always safe to discard it.**MEETING**
   2.  [Trapping Rain Water](https://leetcode.com/submissions/detail/46027130/): different from the problem above in that middle points will affect result, but for 'Container With Most Water' only edge matters.
     1.  **TWO MAX ARRAY**: optimization on-top of n^2 double pointer solution
-    2.  **Stack based solution??**: 
+    2.  **Stack Solution**: [Sol1](https://leetcode.com/submissions/detail/46055525/) and [Sol2](https://leetcode.com/submissions/detail/26418788/): keep track of decreasing range
 
 2.  Use two pointers to maintain boundaries in an array :
   1.  [Sort Colors](https://leetcode.com/submissions/detail/45945610/): use two pointers to track boundary of red/blue, swap. Applicable only to 3 colors.**FAST/SLOW**
