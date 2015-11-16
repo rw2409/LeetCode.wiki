@@ -5,10 +5,13 @@
 1. [Valid Palindrome](https://leetcode.com/submissions/detail/45981674/): always break from loop!**MEETING**
 2. [4Sum](https://leetcode.com/submissions/detail/45986329/): FORGOT to sort.
 3. [Remove Duplicates from Sorted Array II](https://leetcode.com/submissions/detail/46015004/): ++count instead of count++
-4. 
 
 # Notes
-1.  [Container With Most Water](https://leetcode.com/submissions/detail/45979704/): **why two pointers work?** Because the shorter edge will never possibly be part of a Max(it's already smaller than current), so it's always safe to discard it.**MEETING**
+1.  Container Problem:
+  1.  [Container With Most Water](https://leetcode.com/submissions/detail/45979704/): **why two pointers work?** Because the shorter edge will never possibly be part of a Max(it's already smaller than current), so it's always safe to discard it.**MEETING**
+  2.  [Trapping Rain Water](https://leetcode.com/submissions/detail/46027130/): different from the problem above in that middle points will affect result, but for 'Container With Most Water' only edge matters.
+    1.  **TWO MAX ARRAY**: optimization on-top of n^2 double pointer solution
+    2.  **Stack based solution??**: 
 
 2.  Use two pointers to maintain boundaries in an array :
   1.  [Sort Colors](https://leetcode.com/submissions/detail/45945610/): use two pointers to track boundary of red/blue, swap. Applicable only to 3 colors.**FAST/SLOW**
@@ -16,7 +19,6 @@
   3.  [Merge Sorted Array](https://leetcode.com/submissions/detail/45986833/): use pointers to track size of un-merged sub-array, **TWO-ARRAY-POINTER** **REVERSE THINKING**
   4.  [Remove Element](https://leetcode.com/submissions/detail/45987316/): use pointers to track next-to-be processed element and swapped out target element **MEETING, SWAP**
   5.  [Remove Duplicates from Sorted Array](https://leetcode.com/submissions/detail/46013885/) and [Remove Duplicates from Sorted Array II](https://leetcode.com/submissions/detail/46015004/): **READ/WRITE** two pointers; [Remove Element](https://leetcode.com/submissions/detail/45987316/) Problem could be solved with read/write two pointers more easily.
-
 
 3.  [Implement strStr()](https://leetcode.com/submissions/detail/45983932/): simple word for word match, use pointers as matched boundary **FAST/SLOW**
 
@@ -36,3 +38,10 @@
   4.  [Rotate List](https://leetcode.com/submissions/detail/46022149/): good implementation to maintain distance k, joining
 
 7.  **TWO BUCKETS** [Partition List](https://leetcode.com/submissions/detail/46016378/)
+
+8.  **TWO MOVING-BOUNDARY POINTERS**: keep max/min interval
+  1.  [Longest Substring Without Repeating Characters](https://leetcode.com/submissions/detail/46024393/)
+  1.  [Minimum Size Subarray Sum](https://leetcode.com/submissions/detail/46025407/): for loop + inner while
+    1.  Extension: [Minimum Window Substring](https://leetcode.com/submissions/detail/46034063/): condition check is a map comparison instead of simple integer, but idea is still the same
+
+9. [Substring with Concatenation of All Words](https://leetcode.com/submissions/detail/46030769/): Not really use any two pointer solution. Just simply check substring with a word hist-gram
