@@ -7,6 +7,7 @@
 3. [Basic Calculator II](https://leetcode.com/submissions/detail/33288862/): SKIPPED, Post-fix expression with +-*/
 4. [Compare Version Numbers](https://leetcode.com/submissions/detail/46255247/): multiple version number dot? Range within Integer? Integer comparison or Lexical comparison?
 
+5. [Text Justification](https://leetcode.com/submissions/detail/46260971/): single word not end of line, empty string word (There was also a bug in writing spaces for normal lines) **Worth revisiting all edge cases**
 
 # Notes
 1. [Count and Say](https://leetcode.com/submissions/detail/46160631/): first element and last element: key/count
