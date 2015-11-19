@@ -17,5 +17,5 @@
 4.  [Product of Array Except Self](https://leetcode.com/submissions/detail/46345535/): special trick of using single variable to multiply everything, and keep in output array as Left-Multiplies/Right-Multiplies except itself. Similar with  [Trapping Rain Water](https://leetcode.com/submissions/detail/46027130/)
 
 5.  2D array update in place trick:
-  1.  [Game of Life](https://leetcode.com/submissions/detail/46352397/): Binary result with int data type, could use encoding/decoding in place.
+  1.  [Game of Life](https://leetcode.com/submissions/detail/46352397/): Binary result with int data type, could use encoding/decoding in place. (certain bits in binary/decimal used for prev/next)
   2.  [Set Matrix Zeroes](https://leetcode.com/submissions/detail/46344435/): Int result with int data type, could not use encoding. Based on problem property(row, col) we can employ first row/col as a trick for O(m+n) solution.
