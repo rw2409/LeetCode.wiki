@@ -15,6 +15,8 @@
 
 2.  Use two pointers to maintain boundaries in an array :
   1.  [Sort Colors](https://leetcode.com/submissions/detail/45945610/): use two pointers to track boundary of red/blue, swap. Applicable only to 3 colors.**FAST/SLOW**
+    1.  [First Missing Positive](https://leetcode.com/submissions/detail/46428675/) is another similar **SWAP TRICK**
+
   2.  [Move Zeroes](https://leetcode.com/submissions/detail/45982652/): use pointers as boundary **FAST/SLOW**
   3.  [Merge Sorted Array](https://leetcode.com/submissions/detail/45986833/): use pointers to track size of un-merged sub-array, **TWO-ARRAY-POINTER** **REVERSE THINKING**
   4.  [Remove Element](https://leetcode.com/submissions/detail/45987316/): use pointers to track next-to-be processed element and swapped out target element **MEETING, SWAP**
