@@ -2,7 +2,9 @@
 [Problems](https://leetcode.com/tag/array/)
 
 # Previous Bugs
-1. See BSF page for previous bugs
+1.  [Spiral Matrix](https://leetcode.com/submissions/detail/46441849/):watch out for boundary use n-1 instead of n
+2.  [Majority Element II](https://leetcode.com/submissions/detail/46431819/): Concurrent iterating set, duplicates caused by bad way to add to result **WORTH REDO**
+3.  [First Missing Positive](https://leetcode.com/submissions/detail/46428675/): check for null **AND** not empty instead of **OR**: in-place solution is another **swap trick** **Leverage index to value map!** **REDO!!!**
 
 # Notes
 1.  Simple Loop Iterative:[Pascal's Triangle](https://leetcode.com/submissions/detail/46348976/);[Pascal's Triangle II](https://leetcode.com/submissions/detail/46350199/)
@@ -19,3 +21,12 @@
 5.  2D array update in place trick:
   1.  [Game of Life](https://leetcode.com/submissions/detail/46352397/): Binary result with int data type, could use encoding/decoding in place. (certain bits in binary/decimal used for prev/next)
   2.  [Set Matrix Zeroes](https://leetcode.com/submissions/detail/46344435/): Int result with int data type, could not use encoding. Based on problem property(row, col) we can employ first row/col as a trick for O(m+n) solution.
+
+6.  Spiral Matrix Traversal of 2D matrix; watch out for boundary use n-1 instead of n!
+  1.  [Rotate Image](https://leetcode.com/submissions/detail/46439070/): nice impl; left-upper coordinate and index on spiral line
+  2.  [Spiral Matrix II](https://leetcode.com/submissions/detail/46440969/): Reverse of 1; watch out for 1-by-1 matrix special case: do not loop on spiral line
+  3.  [Spiral Matrix](https://leetcode.com/submissions/detail/46441849/): Watch out for case whether width or heigh is finished first, check the other
+
+7.  [Majority Element II](https://leetcode.com/submissions/detail/46431819/): similar idea as [Majority Element](https://leetcode.com/submissions/detail/44050021/), but only reduce with other 2 different chars. Some additional check validation needed as well!!**WORTH REDO**
+
+8.  [Next Permutation](https://leetcode.com/submissions/detail/46437005/): good problem solving, find bigger after smaller; (but which bigger? smallest bigger! what if no bigger?), sort using examples.
