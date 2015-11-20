@@ -9,6 +9,8 @@
 ## Tree and Binary Search 
 ### [Tree](https://github.com/rw2409/LeetCode/wiki/tree)
 ### [Binary Search Tree](https://github.com/rw2409/LeetCode/wiki/BinarySearchTree)
+### [Segment Tree](https://github.com/rw2409/LeetCode/wiki/segment-tree)
+### [Binary Indexed Tree](https://github.com/rw2409/LeetCode/wiki/binary-indexed-tree)
 ### [Binary Search](https://github.com/rw2409/LeetCode/wiki/binary-search)
 ### [Divide and Conquer](https://github.com/rw2409/LeetCode/wiki/divide-and-conquer)
 
