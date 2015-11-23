@@ -20,6 +20,9 @@
 7. [Distinct Subsequences](https://leetcode.com/submissions/detail/44669411/): recursive check out-of-boundary
 8. [Scramble String](https://leetcode.com/submissions/detail/44667309/): return value table indexing
 9. [Regular Expression Matching](https://leetcode.com/submissions/detail/44718871/): empty string matches non-empty pattern!!! not only non-empty strings
+10.  [Nim Game](https://leetcode.com/submissions/detail/46616946/): linear relationship, but could drive a formula so no need to use 0(N) space.
+11.  [Longest Increasing Subsequence](https://leetcode.com/submissions/detail/46525780/): Deriving recursive relationship BUG 
+
 
 # Notes
 1. 1-D, limited look-back recursive relation, we can use constant length array for space optimization.
@@ -41,11 +44,17 @@ loc/glo 2D recursive solution for all cases of k **REDO**
      1. [k = 1 : Best Time to Buy and Sell Stock I](https://leetcode.com/submissions/detail/44315620/)
      1. [k = Infinity: Best Time to Buy and Sell Stock II](https://leetcode.com/submissions/detail/23615217/)
      1. [k = 2: Best Time to Buy and Sell Stock III](https://leetcode.com/submissions/detail/44655973/)
+  1.  [Longest Increasing Subsequence](https://leetcode.com/submissions/detail/46526097/):
+     1. [Normal DP solution N^2](https://leetcode.com/submissions/detail/46526097/)
+     1. [Sort + LCS solution N^2](https://leetcode.com/submissions/detail/46640852/)
+     1. [BinarySearch + DP solution NLog(N)](https://leetcode.com/submissions/detail/46651521/)
+
 
 1. 1-D, full range recursive relation, has to be linear space. Could be looking back or look-forward approach
   1. [Perfect Squares](https://leetcode.com/submissions/detail/44323064/)
   1. [Ugly Number II](https://leetcode.com/submissions/detail/42933514/) Optimization using separate queues or look-forward approach with a heap (**heap solution is in general appropriate for DP look-forward apporach**).
   1. [Palindrome Partitioning II](https://leetcode.com/submissions/detail/44674756/): use reverse direction to facilitate calculation.
+
 
 1. 2-D, limited look-back recursive relation, we can use 1D linear array for space optimization, but with optimized space reset the element first before any self-add (+=/ *=) operation.
   1. [Unique Paths](https://leetcode.com/submissions/detail/44313103/),
