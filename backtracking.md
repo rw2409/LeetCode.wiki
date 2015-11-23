@@ -49,4 +49,5 @@
 
 7. [Permutation Sequence](https://leetcode.com/submissions/detail/44771893/): find sequence number using mod by permutation size.
 
+8. [Additive Number](https://leetcode.com/submissions/detail/46639101/): basically use first two split (backtracking) to determine the sequence,  and probe future sequences **REDO**
   
