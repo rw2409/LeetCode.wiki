@@ -5,7 +5,11 @@
 1. [Find Median from Data Stream](https://leetcode.com/submissions/detail/46622120/): Always add to minHeap, use for priorityQueue, remember to restructure for every push!!!**REDO**
 2. [Peeking Iterator](https://leetcode.com/submissions/detail/46656082/): One element is enough, but a very easy bug **REDO**
 3. [Serialize and Deserialize Binary Tree](https://leetcode.com/submissions/detail/46658998/): Easily mis-use index for substrings.
-
+4. [Range Sum Query 2D - Immutable](https://leetcode.com/submissions/detail/46728875/): empty one dimension array input initialize empty array and return empty gracefully
+5. [Range Sum Query - Mutable](https://leetcode.com/submissions/detail/46733790/): array/binary-indexed-tree index difference; keep track of changed values; difference between update/sum iteration **REDO**
 
 # Notes
-* [Union/Find (Disjoint Set)](http://www.cs.cornell.edu/~wdtseng/icpc/notes/graph_part4.pdf)
+1.  Range Sum Query:
+  1.  [Range Sum Query - Immutable](https://leetcode.com/submissions/detail/46726085/): cumulative sum array, pay attention to range/index
+  2.  [Range Sum Query 2D - Immutable](https://leetcode.com/submissions/detail/46728875/): 2-D cumulative sum array, pay attention to range/index and extra attention to one dimension/empty matrix
+  3.  [Range Sum Query - Mutable](https://leetcode.com/submissions/detail/46733790/): [Binary Indexed Tree](http://www.hawstein.com/posts/binary-indexed-trees.html), initialization using update, index difference, keep track of updated values and pay attention to difference between sum/update loop
