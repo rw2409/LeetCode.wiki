@@ -21,3 +21,5 @@
 
 4. Count 1s or reverse bits: use &1 to get last bit; use >>> and test for 0 or shift for Integer.SIZE.
 5. Encoding into string: [Repeated DNA Sequences](https://leetcode.com/submissions/detail/45426264/)
+
+6. How to get right most 1 for given binary number: num & (-num) from [Binary Indexed Tree](http://www.hawstein.com/posts/binary-indexed-trees.html)
