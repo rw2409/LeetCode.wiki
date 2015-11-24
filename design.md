@@ -13,3 +13,9 @@
   1.  [Range Sum Query - Immutable](https://leetcode.com/submissions/detail/46726085/): cumulative sum array, pay attention to range/index
   2.  [Range Sum Query 2D - Immutable](https://leetcode.com/submissions/detail/46728875/): 2-D cumulative sum array, pay attention to range/index and extra attention to one dimension/empty matrix
   3.  [Range Sum Query - Mutable](https://leetcode.com/submissions/detail/46733790/): [Binary Indexed Tree](http://www.hawstein.com/posts/binary-indexed-trees.html), initialization using update, index difference, keep track of updated values and pay attention to difference between sum/update loop
+
+2.  [LRU Cache](https://leetcode.com/submissions/detail/46739719/)
+  * DoubleListNode (include key), can have method removeFromList, when empty prev/next points to self
+  * MapValue {DoubleListNode, cachedValue}
+  * capacity, map, and DoubleListNode helper to keep track of head/tail of accessList
+  * Remember to moveToHead for set/get, and removeFromTail when size exceeds capacity
