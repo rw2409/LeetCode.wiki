@@ -2,7 +2,7 @@
 [Problems](https://leetcode.com/tag/binary-indexed-tree/)
 
 # Previous Bugs
-1. See BSF page for previous bugs
+1. See design page for previous bugs
 
 # Notes
-* [Union/Find (Disjoint Set)](http://www.cs.cornell.edu/~wdtseng/icpc/notes/graph_part4.pdf)
+1. [Range Sum Query - Mutable](https://leetcode.com/submissions/detail/46733790/): array/binary-indexed-tree index difference; keep track of changed values; difference between update/sum iteration **REDO**
