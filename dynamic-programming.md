@@ -44,7 +44,7 @@ loc/glo 2D recursive solution for all cases of k **REDO**
      1. [k = 1 : Best Time to Buy and Sell Stock I](https://leetcode.com/submissions/detail/44315620/)
      1. [k = Infinity: Best Time to Buy and Sell Stock II](https://leetcode.com/submissions/detail/23615217/)
      1. [k = 2: Best Time to Buy and Sell Stock III](https://leetcode.com/submissions/detail/44655973/)
-     1. [cooldown after sell: Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/submissions/detail/46809321/)
+     1. [cooldown after sell: Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/submissions/detail/46809321/):N^2 solution
   1.  [Longest Increasing Subsequence](https://leetcode.com/submissions/detail/46526097/):
      1. [Normal DP solution N^2](https://leetcode.com/submissions/detail/46526097/)
      1. [Sort + LCS solution N^2](https://leetcode.com/submissions/detail/46640852/)
