@@ -23,3 +23,9 @@
 
 * Parentheses problems:
 [Longest Valid Parentheses](https://leetcode.com/submissions/detail/44628669/) Stack solution to maintain unmatched characters, very similar with valid Parentheses problem. 1D DP solution exist as well.
+
+* [Verify Preorder Sequence in Binary Search Tree] **REDO**(https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/verify_preorder_sequence_in_binary_search_tree):
+  1.  Reuse array to simulate stack
+  2.  use stack to keep track of min
+  3.  Verify InOrder? just check it's sorted.
+  4.  Verify PostOrder? reverse the input, check max instead of min, similar implementation as preorder
