@@ -12,6 +12,9 @@
 1. Repeated DNA Sequences: <https://leetcode.com/submissions/detail/43379601/>
 1. Count Primes: <https://leetcode.com/submissions/detail/30801678/> [UNDRE STAND the mark-off algorithm]
 1. Substring with Concatenation of All Words <https://leetcode.com/submissions/detail/43409059/>
+1. [Sparse Matrix Multiplication](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/sparse_matrix_multiplication)**REDO? Minor Bug on Matrix dimension**
+1. [Unique Word Abbreviation](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/unique_word_abbreviation)**Understand the problem, implementation has some minorBug REDO**
+
 
 # Notes
 * [SUDOKU column mapping using 3-d array](https://leetcode.com/submissions/detail/43307925/)[SUDOKU SOLVER RECURRSIVE](https://leetcode.com/submissions/detail/43310723/)
