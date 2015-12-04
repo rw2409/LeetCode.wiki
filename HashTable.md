@@ -29,6 +29,8 @@
 1.  Counting
   1.  [Longest Substring with At Most Two Distinct Characters](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/longest_substring_with_at_most_two_distinct_characters): count of occurances
   2.  [Palindrome Permutation](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/palindrome_permutation): count + problem solving
+  3.  [Two Sum III - Data structure design](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/two_sum_iii_data_structure_design): count + equal pair check!!
+
 2.  Mapping/Mirror identity relation
   1.  [Group Shifted Strings](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/group_shifted_strings): group identity, watch out for shifting out of range; attention to requirements of sorting
   2.  [Strobogrammatic Number](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/strobogrammatic_number): pair, two meet pointers **BUG: forogt 0**
