@@ -24,3 +24,11 @@
 * When dealing with Anagrams, try to sort words first, typically will make code easier:
    [Valid Anagram](https://leetcode.com/submissions/detail/41419770/), [Group Anagrams](https://leetcode.com/submissions/detail/43304171/)
 * Simple HashCode count: [Bulls and Cows](https://leetcode.com/submissions/detail/46618924/)
+
+# Usage:
+1.  Counting
+  1.  [Longest Substring with At Most Two Distinct Characters](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/longest_substring_with_at_most_two_distinct_characters): count of occurances
+  2.  [Palindrome Permutation](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/palindrome_permutation): count + problem solving
+2.  Mapping/Mirror identity relation
+  1.  [Group Shifted Strings](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/group_shifted_strings): group identity, watch out for shifting out of range; attention to requirements of sorting
+  2.  [Strobogrammatic Number](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/strobogrammatic_number): pair, two meet pointers **BUG: forogt 0**
