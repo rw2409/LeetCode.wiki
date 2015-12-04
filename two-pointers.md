@@ -28,6 +28,7 @@
   1.  [3Sum](https://leetcode.com/submissions/detail/45985285/): use set to remove duplicates, correct subArray
   2.  [4Sum](https://leetcode.com/submissions/detail/45986329/): double nested loop of the above
   3.  [3Sum Closest](https://leetcode.com/submissions/detail/45985809/): keep track of minDiff (in terms of abs value)
+  4.  [Two Sum III - Data structure design](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/two_sum_iii_data_structure_design): use hashTable is better since add is less expensive.
 
 5.  Palindrome Problems:
   1.  [Valid Palindrome](https://leetcode.com/submissions/detail/45981674/): **MEETING Pointers**
@@ -43,6 +44,7 @@
 
 8.  **TWO MOVING-BOUNDARY POINTERS**: keep max/min interval
   1.  [Longest Substring Without Repeating Characters](https://leetcode.com/submissions/detail/46024393/)
+    1.  Extension: [Longest Substring with At Most Two Distinct Characters](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/longest_substring_without_repeating_characters)
   1.  [Minimum Size Subarray Sum](https://leetcode.com/submissions/detail/46025407/): for loop + inner while
     1.  Extension: [Minimum Window Substring](https://leetcode.com/submissions/detail/46034063/): condition check is a map comparison instead of simple integer, but idea is still the same
 
