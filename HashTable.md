@@ -14,7 +14,7 @@
 1. Substring with Concatenation of All Words <https://leetcode.com/submissions/detail/43409059/>
 1. [Sparse Matrix Multiplication](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/sparse_matrix_multiplication)**REDO? Minor Bug on Matrix dimension**
 1. [Unique Word Abbreviation](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/unique_word_abbreviation)**Understand the problem, implementation has some minorBug REDO**
-
+1.  [Shortest Word Distance II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/shortest_word_distance_iii): BUG: forgot to put to map
 
 # Notes
 * [SUDOKU column mapping using 3-d array](https://leetcode.com/submissions/detail/43307925/)[SUDOKU SOLVER RECURRSIVE](https://leetcode.com/submissions/detail/43310723/)
@@ -34,3 +34,8 @@
 2.  Mapping/Mirror identity relation
   1.  [Group Shifted Strings](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/group_shifted_strings): group identity, watch out for shifting out of range; attention to requirements of sorting
   2.  [Strobogrammatic Number](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/strobogrammatic_number): pair, two meet pointers **BUG: forogt 0**
+
+3.  Word Distance
+  1.  [Shortest Word Distance](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/shortest_word_distance)
+  2.  [Shortest Word Distance II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/shortest_word_distance_ii): check requirement, same word same pos need to skip
+  3.  [Shortest Word Distance II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/shortest_word_distance_iii): BUG: forgot to put to map
