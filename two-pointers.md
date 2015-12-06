@@ -25,6 +25,7 @@
 3.  [Implement strStr()](https://leetcode.com/submissions/detail/45983932/): simple word for word match, use pointers as matched boundary **FAST/SLOW**
 
 4.  X-Sum problem [sort + tow pointer Meet + subRangeRecursive + set to remove duplicates] **MEET pointers, this is faster, easier and more flexible than hashtable solution**
+  0.  [Two Sum II - Input array is sorted](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/two_sum_ii_input_array_is_sorted): base case
   1.  [3Sum](https://leetcode.com/submissions/detail/45985285/): use set to remove duplicates, correct subArray
   2.  [4Sum](https://leetcode.com/submissions/detail/45986329/): double nested loop of the above
   3.  [3Sum Closest](https://leetcode.com/submissions/detail/45985809/): keep track of minDiff (in terms of abs value)
