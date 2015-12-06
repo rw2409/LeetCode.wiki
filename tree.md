@@ -36,7 +36,10 @@
 ,[Minimum Depth of Binary Tree](https://leetcode.com/submissions/detail/43623294/)(different with maxDepth)
 ,[Binary Tree Paths](https://leetcode.com/submissions/detail/43815902/)
 ,[Sum Root to Leaf Numbers](https://leetcode.com/submissions/detail/43824640/) (no naive simple recursive)
-,[Binary Tree Maximum Path Sum](https://leetcode.com/submissions/detail/43911974/)
+,[Binary Tree Maximum Path Sum](https://leetcode.com/submissions/detail/43911974/):MetaData
+,[Binary Tree Longest Consecutive Sequence](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/longest_consecutive_sequence):MetaData
+,[Count Univalue Subtrees](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/count_univalue_subtrees):MetaData
+
 
 * bottom-up: different left/right child tree
 [Unique Binary Search Trees](https://leetcode.com/submissions/detail/43518992/), 
@@ -44,12 +47,15 @@
 (Watch out for the copy behavior and case when n == 0 or 1)
 [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/submissions/detail/43827770/)
 [Count Complete Tree Nodes](https://leetcode.com/submissions/detail/43913103/)
+  *  Tree Transform: [Binary Tree Upside Down](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/binary_tree_upside_down): figure out the right transform and do it from child to parent! **REDO**
+
 
 * bottom-up: Modification
 [Invert Binary Tree](https://leetcode.com/submissions/detail/43833971/)
 
 * bottom-up: MUST REDO
 [**Lowest Common Ancestor of a Binary Tree**](https://leetcode.com/submissions/detail/32963014/)(return value of the recursive function has actually changed!)
+
 
 ## Two-Tree Comparison:
 * Recursive--check for null root (single, both, none):
