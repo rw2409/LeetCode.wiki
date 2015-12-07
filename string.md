@@ -8,6 +8,8 @@
 4. [Compare Version Numbers](https://leetcode.com/submissions/detail/46255247/): multiple version number dot? Range within Integer? Integer comparison or Lexical comparison?
 5. [Text Justification](https://leetcode.com/submissions/detail/46260971/): single word not end of line, empty string word (There was also a bug in writing spaces for normal lines) **Worth revisiting all edge cases**
 6. [Read N Characters Given Read4](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/read_n_characters_given_read4)
+7. [One Edit Distance](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/one_edit_distance): special optimization for one difference.**REDO**
+  1.  Different with [Edit Distance](https://leetcode.com/submissions/detail/44661213/), overkill will TLE
 
 # Notes
 1. [Count and Say](https://leetcode.com/submissions/detail/46160631/): first element and last element: key/count
