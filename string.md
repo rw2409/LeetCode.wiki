@@ -6,8 +6,8 @@
 2. [Longest Common Prefix](https://leetcode.com/submissions/detail/46166154/): forgot to break from first non-equal character
 3. [Basic Calculator II](https://leetcode.com/submissions/detail/33288862/): SKIPPED, Post-fix expression with +-*/
 4. [Compare Version Numbers](https://leetcode.com/submissions/detail/46255247/): multiple version number dot? Range within Integer? Integer comparison or Lexical comparison?
-
 5. [Text Justification](https://leetcode.com/submissions/detail/46260971/): single word not end of line, empty string word (There was also a bug in writing spaces for normal lines) **Worth revisiting all edge cases**
+6. [Read N Characters Given Read4](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/read_n_characters_given_read4)
 
 # Notes
 1. [Count and Say](https://leetcode.com/submissions/detail/46160631/): first element and last element: key/count
@@ -15,3 +15,6 @@
 3. [Longest Palindromic Substring](https://leetcode.com/submissions/detail/46163284/): should tagged as DP. Basic DP problem
 4. [Shortest Palindrome](https://leetcode.com/submissions/detail/46249961/): TLE for DP or naive Palindrome solution. C version of naive implementation pass. Could leverage KMP prefix. SKIPPED.
 5. [Reverse Words in a String](https://leetcode.com/submissions/detail/46251322/): Trailing/prefixing empty spaces? Multiple spaces between words? Use string split functions. Reverse all and then reverse each word.
+  1.  [Reverse Words in a String II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/reverse_words_in_a_string_ii): no trailing/prefix empty spaces and multi-spaces, do it in place
+6. [Read N Characters Given Read4](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/read_n_characters_given_read4): uses index from i to n, and pull from read4() if necessary.**REDO**
+  1.  [Read N Characters Given Read4 II - Call multiple times](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/read_n_characters_given_read4_ii_call_multiple_times): uses global variable to maintain status
