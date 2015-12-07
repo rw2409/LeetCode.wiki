@@ -5,6 +5,8 @@
 1. Find Peak Element: <https://leetcode.com/submissions/detail/43961603/> [Infinite Loop]
 2. Dungeon Game: <https://leetcode.com/submissions/detail/44011202/> [Reverse Input Check]
 3. [BinarySearch + DP solution NLog(N)](https://leetcode.com/submissions/detail/46651521/) **REDO!!**
+4. [Count of Smaller Numbers After Self](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/count_of_smaller_numbers_after_self) **REDO!!**: investigate other tree data-structure, sortedArray + binary search is a good data structure to find smaller/bigger etc.
+
 
 # Notes
 * Search in Rotated Sorted Array (branch based on array shape, How to deal with case when a[mid] == a[start]?) 
@@ -17,6 +19,8 @@
 [Search Insert Position](https://leetcode.com/submissions/detail/43963269/),
 [Search for a Range](https://leetcode.com/submissions/detail/43964422/),
 [Search a 2D Matrix](https://leetcode.com/submissions/detail/43965956/)
+  *  [Count of Smaller Numbers After Self](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/count_of_smaller_numbers_after_self) comparing with modified BST (with count and treeSize), sortedArray + binary search is a good data structure to find smaller/bigger etc.
+
 
 * Math-Operation using BinarySearch -- watch out for integer overflow
 [Divide Two Integers](https://leetcode.com/submissions/detail/44008031/),
