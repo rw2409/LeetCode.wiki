@@ -11,6 +11,8 @@
 
 # Notes
 1.  Interval problems: [Insert Interval](https://leetcode.com/submissions/detail/26888753/); [Merge Intervals](https://leetcode.com/submissions/detail/45896048/): keep in mind on overlap function: make sure test left/right which is greater.
+  1.  [Meeting Rooms](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/meeting_rooms): sort + nearest two overlap or not
+  2.  [Meeting Rooms II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/meeting_rooms_ii): Two sorted types of events or use a priorityQueue ordered by finish time **CHECK**
 
 2.  Sort Implementations:
   1.  InsertionSort: Simplest to implement for naive sort, use helper list
