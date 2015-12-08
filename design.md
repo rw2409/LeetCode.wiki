@@ -7,6 +7,7 @@
 3. [Serialize and Deserialize Binary Tree](https://leetcode.com/submissions/detail/46658998/): Easily mis-use index for substrings.
 4. [Range Sum Query 2D - Immutable](https://leetcode.com/submissions/detail/46728875/): empty one dimension array input initialize empty array and return empty gracefully
 5. [Range Sum Query - Mutable](https://leetcode.com/submissions/detail/46733790/): array/binary-indexed-tree index difference; keep track of changed values; difference between update/sum iteration **REDO**
+6. [Flatten 2D Vector](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/flatten_2d_vector): multiple empty vector? **REDO**
 
 # Notes
 1.  Range Sum Query:
