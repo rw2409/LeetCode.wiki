@@ -32,6 +32,7 @@
   1. [Maximum Product Subarray](https://leetcode.com/submissions/detail/44516954/): The same as above
   1. [Climbing Stairs](https://leetcode.com/submissions/detail/44311114/)
   1. [Best Time to Buy and Sell Stock](https://leetcode.com/submissions/detail/44315620/)(DP problem of Max-Diff with previous minValue)
+  1. [Strobogrammatic Number II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/strobogrammatic_number_ii)
 
 1. 1-D/2-D, max/min problem, use loc/glo optimal correlation
   1. [House Robber](https://leetcode.com/submissions/detail/44310441/): Watch out do not mod input array during optimization
