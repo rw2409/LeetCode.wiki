@@ -11,6 +11,8 @@
 7.  [Excel Sheet Column Title](https://leetcode.com/submissions/detail/45816666/): **REDO**: rewrite values using the representation with 26
 8.  [Integer to English Words](https://leetcode.com/submissions/detail/45824419/): block may contains empty string which can cause extra spaces. Use Collectors.joinning() to join strings.
 9.  [Fraction to Recurring Decimal](https://leetcode.com/submissions/detail/45828703/):  **REDO**, check bug in link
+10. [Strobogrammatic Number II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/strobogrammatic_number_ii): Number should have no leading 0s; pairs should include 0; one digit match should not contain 6 with 9
+
 
 # Notes
 1.  Same DataType value change: watch out for overflow, can use bigger data type say Long
