@@ -5,14 +5,16 @@
 1.  [Spiral Matrix](https://leetcode.com/submissions/detail/46441849/):watch out for boundary use n-1 instead of n
 2.  [Majority Element II](https://leetcode.com/submissions/detail/46431819/): Concurrent iterating set, duplicates caused by bad way to add to result **WORTH REDO**
 3.  [First Missing Positive](https://leetcode.com/submissions/detail/46428675/): check for null **AND** not empty instead of **OR**: in-place solution is another **swap trick** **Leverage index to value map!** **REDO!!!**
+4.  [Missing Ranges](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/missing_ranges): last element is n-1 instead of n
 
 # Notes
 1.  Simple Loop Iterative:[Pascal's Triangle](https://leetcode.com/submissions/detail/46348976/);[Pascal's Triangle II](https://leetcode.com/submissions/detail/46350199/)
 
 2.  Maintains continous property during loop: (special first/last element)
 [Summary Ranges](https://leetcode.com/submissions/detail/46347668/) simialr as 
-  1.  [Count and Say](https://leetcode.com/submissions/detail/46160631/)
-  2.  [Length of Last Word](https://leetcode.com/submissions/detail/46158871/)
+  1.  [Missing Ranges](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/missing_ranges): good catch for duplicated elements and when there is no ranges from array, **Worth REDO**
+  2.  [Count and Say](https://leetcode.com/submissions/detail/46160631/)
+  3.  [Length of Last Word](https://leetcode.com/submissions/detail/46158871/)
 
 3.  [Rotate Array](https://leetcode.com/submissions/detail/46340959/): special trick of using reverse O(1) space; make sure k is positive and smaller than total size.
 
