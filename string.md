@@ -20,3 +20,4 @@
   1.  [Reverse Words in a String II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/reverse_words_in_a_string_ii): no trailing/prefix empty spaces and multi-spaces, do it in place
 6. [Read N Characters Given Read4](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/read_n_characters_given_read4): uses index from i to n, and pull from read4() if necessary.**REDO**
   1.  [Read N Characters Given Read4 II - Call multiple times](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/read_n_characters_given_read4_ii_call_multiple_times): uses global variable to maintain status
+  2.  [Flatten 2D Vector](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/flatten_2d_vector): Similar but this problem can have multiple leading empty vectors but Read4 empty means finished.
