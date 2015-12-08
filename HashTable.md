@@ -34,6 +34,8 @@
 2.  Mapping/Mirror identity relation
   1.  [Group Shifted Strings](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/group_shifted_strings): group identity, watch out for shifting out of range; attention to requirements of sorting
   2.  [Strobogrammatic Number](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/strobogrammatic_number): pair, two meet pointers **BUG: forogt 0**
+    1. [Strobogrammatic Number II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/strobogrammatic_number_ii): leading 0s and one digit has bugs!!
+    1.  [Strobogrammatic Number III](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/strobogrammatic_number_iii): follow up
 
 3.  Word Distance
   1.  [Shortest Word Distance](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/shortest_word_distance)
