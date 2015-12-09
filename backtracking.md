@@ -50,4 +50,8 @@
 7. [Permutation Sequence](https://leetcode.com/submissions/detail/44771893/): find sequence number using mod by permutation size.
 
 8. [Additive Number](https://leetcode.com/submissions/detail/46639101/): basically use first two split (backtracking) to determine the sequence,  and probe future sequences **REDO**
-  
+
+9. Guarantee To Win Problem: GuaranteeToWin: for any in iteration if there is not GuaranteeToWin
+  1.  [Flip Game II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/flip_game_ii): Memoization can pass 
+    1.  [Flip Game](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/flip_game): Simple String Iteration
+  2.  [Nim Game](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/nim_game): Space Limit exceeds even with Memoization, needs to find out Math formula pattern.
