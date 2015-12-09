@@ -22,6 +22,7 @@
 9. [Regular Expression Matching](https://leetcode.com/submissions/detail/44718871/): empty string matches non-empty pattern!!! not only non-empty strings
 10.  [Nim Game](https://leetcode.com/submissions/detail/46616946/): linear relationship, but could drive a formula so no need to use 0(N) space.
 11.  [Longest Increasing Subsequence](https://leetcode.com/submissions/detail/46525780/): Deriving recursive relationship BUG 
+12.  [Paint House II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_house_ii): Find MinColor when dealing with single color? **CHECK**
 
 
 # Notes
@@ -33,6 +34,8 @@
   1. [Climbing Stairs](https://leetcode.com/submissions/detail/44311114/)
   1. [Best Time to Buy and Sell Stock](https://leetcode.com/submissions/detail/44315620/)(DP problem of Max-Diff with previous minValue)
   1. [Strobogrammatic Number II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/strobogrammatic_number_ii)
+  1.  [Paint House](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_house): simple mutual-exclusive relationship
+    1.  [Paint House II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_house_ii): O(NK) solution is tricky: leveraging everyone but firstColor can work with firstColor
 
 1. 1-D/2-D, max/min problem, use loc/glo optimal correlation
   1. [House Robber](https://leetcode.com/submissions/detail/44310441/): Watch out do not mod input array during optimization
