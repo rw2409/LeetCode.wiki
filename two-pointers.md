@@ -31,7 +31,6 @@
   2.  [4Sum](https://leetcode.com/submissions/detail/45986329/): double nested loop of the above
   3.  [3Sum Closest](https://leetcode.com/submissions/detail/45985809/): keep track of minDiff (in terms of abs value)
   4.  [3Sum Smaller](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/three_sum_smaller): **REDO/CHECK**: how to deal with bigger/smaller during pointers merging? 
-
   5.  [Two Sum III - Data structure design](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/two_sum_iii_data_structure_design): use hashTable is better since add is less expensive.
 
 
