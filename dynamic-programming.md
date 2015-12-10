@@ -36,6 +36,7 @@
   1. [Strobogrammatic Number II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/strobogrammatic_number_ii)
   1.  [Paint House](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_house): simple mutual-exclusive relationship
     1.  [Paint House II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_house_ii): O(NK) solution is tricky: leveraging everyone but firstColor can work with firstColor
+    2.  [Paint Fence](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_fence): Extension of two-step look-back, 2D optimization required. In addition, for small n <=2 use formula directly; use sum to improve native recursive relationship by O(K) **Worth Checking at least**
 
 1. 1-D/2-D, max/min problem, use loc/glo optimal correlation
   1. [House Robber](https://leetcode.com/submissions/detail/44310441/): Watch out do not mod input array during optimization
@@ -69,6 +70,7 @@ loc/glo 2D recursive solution for all cases of k **REDO**
   1. [Interleaving String](https://leetcode.com/submissions/detail/44663972/): left or right
   1. [Distinct Subsequences](https://leetcode.com/submissions/detail/44669411/): recursive check out-of-boundary
   1. [Scramble String](https://leetcode.com/submissions/detail/44667309/): return value table indexing
+  1.  [Paint Fence](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_fence): Extension of two-step look-back, 2D optimization required. In addition, for small n <=2 use formula directly; use sum to improve native recursive relationship by O(K) **Worth Checking at least**
 
 1. Two String related question: 2D recursive relationship, build table using size of the string as base condition is empty strings. Accessing values will be index-1, return value will need to use length as well. Watch out for loop condition and recursive relationship condition 
   1. [Edit Distance](https://leetcode.com/submissions/detail/44661213/): add, remove, replace(equal or not)
