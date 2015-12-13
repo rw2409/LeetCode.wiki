@@ -8,7 +8,6 @@
 3. Indexing condition range: array out of boundary
 4. Special Return Value(empty, first or last), return value index
 
-
 # Previous Bugs
 1. with optimized space reset the element first before any self-add (+=/ *=) operation.
 [Unique Paths](https://leetcode.com/submissions/detail/5631342/),
@@ -59,6 +58,8 @@ loc/glo 2D recursive solution for all cases of k **REDO**
 1. 1-D, full range recursive relation, has to be linear space. Could be looking back or look-forward approach
   1. [Perfect Squares](https://leetcode.com/submissions/detail/44323064/)
   1. [Ugly Number II](https://leetcode.com/submissions/detail/42933514/) Optimization using separate queues or look-forward approach with a heap (**heap solution is in general appropriate for DP look-forward apporach**).
+    1.  [Super Ugly Number](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/super_ugly_number): Watch out for potential **duplicates**!!! [Ugly Number II Implementation](https://leetcode.com/submissions/detail/42933514/) happens to eliminate duplicates. **How to solve with HEAP**?
+
   1. [Palindrome Partitioning II](https://leetcode.com/submissions/detail/44674756/): use reverse direction to facilitate calculation.
 
 
