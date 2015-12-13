@@ -7,6 +7,8 @@
 2. Indexing: start/end
 3. Indexing condition range: array out of boundary
 4. Special Return Value(empty, first or last), return value index
+5.[Super Ugly Number](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/super_ugly_number): Watch out for potential **duplicates**!!! **How to solve with HEAP**?
+
 
 # Previous Bugs
 1. with optimized space reset the element first before any self-add (+=/ *=) operation.
