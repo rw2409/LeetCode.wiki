@@ -6,6 +6,8 @@
 2.  [Majority Element II](https://leetcode.com/submissions/detail/46431819/): Concurrent iterating set, duplicates caused by bad way to add to result **WORTH REDO**
 3.  [First Missing Positive](https://leetcode.com/submissions/detail/46428675/): check for null **AND** not empty instead of **OR**: in-place solution is another **swap trick** **Leverage index to value map!** **REDO!!!**
 4.  [Missing Ranges](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/missing_ranges): last element is n-1 instead of n
+5.  [Find the Celebrity](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/find_the_celebrity): find the candidate, but needs two validation!!!
+
 
 # Notes
 1.  Simple Loop Iterative:[Pascal's Triangle](https://leetcode.com/submissions/detail/46348976/);[Pascal's Triangle II](https://leetcode.com/submissions/detail/46350199/)
@@ -32,3 +34,5 @@
 7.  [Majority Element II](https://leetcode.com/submissions/detail/46431819/): similar idea as [Majority Element](https://leetcode.com/submissions/detail/44050021/), but only reduce with other 2 different chars. Some additional check validation needed as well!!**WORTH REDO**
 
 8.  [Next Permutation](https://leetcode.com/submissions/detail/46437005/): good problem solving, find bigger after smaller; (but which bigger? smallest bigger! what if no bigger?), sort using examples.
+
+9.  [Find the Celebrity](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/find_the_celebrity): every comparison reduces the problem by 1, similar as finding majority item
