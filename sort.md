@@ -23,5 +23,6 @@
    [Valid Anagram](https://leetcode.com/submissions/detail/41419770/), [Group Anagrams](https://leetcode.com/submissions/detail/43304171/)
 
 4.  [Sort Colors](https://leetcode.com/submissions/detail/45945610/): three values, constant space using swap + two pointers (The use of while loop on different different input to increment index or not is very good) 
+  1.  [Wiggle Sort](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/wiggle_sort): leverage the example, use the extreme case to guarantee.
 
 5.  [Largest Number](https://leetcode.com/submissions/detail/45946878/): overriding compare function to sort to achieve the goal. **Watch out for this compareTo function**, use lambda expression for compareTo
