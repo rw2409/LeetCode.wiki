@@ -7,7 +7,8 @@
   1.  [Flatten 2D Vector](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/flatten_2d_vector): multiple empty vector? **REDO**
   2.  [Zigzag Iterator](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/zigzag_iterator): naive not initialized NPE bug; keep alive iterators in ArrayList and watch for size and index to iterators.
 
-3. [Serialize and Deserialize Binary Tree](https://leetcode.com/submissions/detail/46658998/): Easily mis-use index for substrings.
+3. [Serialize and Deserialize Binary Tree](https://leetcode.com/submissions/detail/46658998/): Easily mis-use index for substrings. **REDO?**
+   
 4. [Range Sum Query 2D - Immutable](https://leetcode.com/submissions/detail/46728875/): empty one dimension array input initialize empty array and return empty gracefully
 5. [Range Sum Query - Mutable](https://leetcode.com/submissions/detail/46733790/): array/binary-indexed-tree index difference; keep track of changed values; difference between update/sum iteration **REDO**
 
@@ -22,3 +23,6 @@
   * MapValue {DoubleListNode, cachedValue}
   * capacity, map, and DoubleListNode helper to keep track of head/tail of accessList
   * Remember to moveToHead for set/get, and removeFromTail when size exceeds capacity
+
+3. [Serialize and Deserialize Binary Tree](https://leetcode.com/submissions/detail/46658998/): Easily mis-use index for substrings; use header format include length of data to encode and decode.
+  *  [Encode and Decode Strings](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/encode_and_decode_strings): 
