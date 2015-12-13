@@ -26,3 +26,5 @@
   1.  [Wiggle Sort](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/wiggle_sort): leverage the example, use the extreme case to guarantee.
 
 5.  [Largest Number](https://leetcode.com/submissions/detail/45946878/): overriding compare function to sort to achieve the goal. **Watch out for this compareTo function**, use lambda expression for compareTo
+
+6.  [Best Meeting Point](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/best_meeting_point): reduces to 1D to investigate and then extend back to 2D.
