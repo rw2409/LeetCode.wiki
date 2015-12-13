@@ -24,5 +24,5 @@
   * capacity, map, and DoubleListNode helper to keep track of head/tail of accessList
   * Remember to moveToHead for set/get, and removeFromTail when size exceeds capacity
 
-3. [Serialize and Deserialize Binary Tree](https://leetcode.com/submissions/detail/46658998/): Easily mis-use index for substrings; use header format include length of data to encode and decode.
-  *  [Encode and Decode Strings](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/encode_and_decode_strings): 
+3. [Serialize and Deserialize Binary Tree](https://leetcode.com/submissions/detail/46658998/): Easily mis-use index for substrings; 
+  *  [Encode and Decode Strings](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/encode_and_decode_strings): use header format (headerLeft + len + headerRight) to include length of data to encode and decode; dealing with null with elegance.
