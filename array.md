@@ -32,7 +32,7 @@
   3.  [Spiral Matrix](https://leetcode.com/submissions/detail/46441849/): Watch out for case whether width or heigh is finished first, check the other
 
 7.  [Majority Element II](https://leetcode.com/submissions/detail/46431819/): similar idea as [Majority Element](https://leetcode.com/submissions/detail/44050021/), but only reduce with other 2 different chars. Some additional check validation needed as well!!**WORTH REDO**
+  1.  Similar with [Find the Celebrity](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/find_the_celebrity): every comparison reduces the problem by 1
 
 8.  [Next Permutation](https://leetcode.com/submissions/detail/46437005/): good problem solving, find bigger after smaller; (but which bigger? smallest bigger! what if no bigger?), sort using examples.
 
-9.  [Find the Celebrity](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/find_the_celebrity): every comparison reduces the problem by 1, similar as finding majority item
