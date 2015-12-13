@@ -38,3 +38,5 @@
 
 * Practical non-standard BinarySearch (continue)
 [Median of Two Sorted Arrays](https://leetcode.com/submissions/detail/44081006/)[sorted and then compare with sum of median sequence]
+
+* [Smallest Rectangle Enclosing Black Pixels](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/smallest_rectangle_enclosing_black_pixels): Traverse to find boundaries. Is there any BinarySearch solution?
