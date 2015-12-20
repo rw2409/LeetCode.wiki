@@ -6,3 +6,4 @@
 
 # Notes
 1. [Range Sum Query - Mutable](https://leetcode.com/submissions/detail/46733790/): array/binary-indexed-tree index difference; keep track of changed values; difference between update/sum iteration **REDO**
+  1.  [Reference](http://www.hawstein.com/posts/binary-indexed-trees.html)
