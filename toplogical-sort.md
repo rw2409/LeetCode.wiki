@@ -12,5 +12,6 @@
   2.  [Course Schedule II](https://leetcode.com/submissions/detail/45283665/)[use one additional list]
   3.  **REDO** [Alien Dictionary](https://leetcode.com/submissions/detail/48156329/): translate order to edges
 
-
 1.  [Graph Valid Tree](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/graph_valid_tree): edge number (circle, removed duplicated edges already?) and connection; alternatives to use topological sort **How to implement Toplogical sort?**
+
+2.  [Minimum Height Trees](https://leetcode.com/submissions/detail/48378577/): cut edges with outmost nodes layer by layer, similar as toplogical sort.
