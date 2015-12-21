@@ -6,3 +6,4 @@
 
 # Notes
 * [Union/Find (Disjoint Set)](http://www.cs.cornell.edu/~wdtseng/icpc/notes/graph_part4.pdf)
+* [Number of Islands II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/number_of_islands_ii): add/remove counter by checking set group id.
