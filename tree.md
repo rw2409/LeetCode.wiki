@@ -26,7 +26,7 @@
 * [Kth Smallest Element in a BST](https://leetcode.com/submissions/detail/43821396/)
 
 * [Binary Tree Vertical Order Traversal](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/binary_tree_vertical_order_traversal): using O(N) heap to hold all properties for all nodes, and then sort by property (height, wdith_index, visit_order), use visit_order to break tie!
-  *  Any better solution than O(N) space O(NLogN) time?
+  *  Any better solution than O(N) space O(NLogN) using Hashtable?
 
 ## Single Tree Recursive:
 * information pass: top-down
