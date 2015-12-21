@@ -1,5 +1,6 @@
 # Problem List
 [Problems](https://leetcode.com/tag/backtracking/)
+
 1.  Base condition
 2.  Recursive to smaller problem and add on top of subproblem solutions.
 3.  Sometimes requires pre-build dp tables or leverages efficient data structures like trie.
