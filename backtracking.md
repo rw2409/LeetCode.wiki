@@ -12,7 +12,7 @@
 3. [Word Search II(list of words)](https://leetcode.com/submissions/detail/44989492/): [Array as visited map is more performant, remember to use set to avoid duplicates, try to avoid copy from set to list when unnecessary]
 4.  [Palindrome Partitioning (similar as minCut)] (https://leetcode.com/submissions/detail/44974003/)[build palindrome table has to use length as outer loop variable]
 5.  [Word Ladder II](https://leetcode.com/submissions/detail/44983858/): forgot to add words; tuning the BFS procedure to **enqueue only once** for every nodes.
-
+6.  [Word Pattern II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/word_pattern_ii): recursive using back-tracking, remember to **reset** shared premise data across different sub problems.
 
 # Notes
 1. Bigger problem built on top of smaller problem using return value.
@@ -44,6 +44,7 @@
 5. Word cut [maintains current Index, and valid substring table]
   1.  [Word Break II] (https://leetcode.com/submissions/detail/44679631/)[check vocabulary to optimize, use substring style table to index]
   2.  [Palindrome Partitioning (similar as minCut)] (https://leetcode.com/submissions/detail/44974003/)[**build palindrome table has to use length as outer loop variable**]
+  3.  [Word Pattern II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/word_pattern_ii): recursive using back-tracking, remember to reset shared premise data across different sub problems.
  
 6. Ultimate Graph + backtracking problem [Word Ladder II](https://leetcode.com/submissions/detail/44983858/)[DFS+BFS+BFS tunning]
   1.  use hashtable to store source list information and use DFS to retrieve all paths
