@@ -20,6 +20,11 @@
   1.  [Single Number II](https://leetcode.com/submissions/detail/45419897/): properties of each bit of sum value of all numbers?(considering they are three pairs, the solution is extensible to n pairs)
 
 4. Count 1s or reverse bits: use &1 to get last bit; use >>> and test for 0 or shift for Integer.SIZE.
+
 5. Encoding into string: [Repeated DNA Sequences](https://leetcode.com/submissions/detail/45426264/)
 
 6. How to get right most 1 for given binary number: num & (-num) from [Binary Indexed Tree](http://www.hawstein.com/posts/binary-indexed-trees.html)
+
+7. [Maximum Product of Word Lengths](https://leetcode.com/submissions/detail/48226750/):
+  1.  Simple O(N^2) enumeration to test, cache length firstly
+  2.  **How to use Bit Manipulation to optimize?**
