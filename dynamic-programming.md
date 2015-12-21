@@ -74,6 +74,7 @@ loc/glo 2D recursive solution for all cases of k **REDO**
   1. [Distinct Subsequences](https://leetcode.com/submissions/detail/44669411/): recursive check out-of-boundary
   1. [Scramble String](https://leetcode.com/submissions/detail/44667309/): return value table indexing
   1.  [Paint Fence](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_fence): Extension of two-step look-back, 2D optimization required. In addition, for small n <=2 use formula directly; use sum to improve native recursive relationship by O(K) **Worth Checking at least**
+  1. [Burst Balloons](https://leetcode.com/submissions/detail/48374073/): **Special** in that problem is modeled as for substring (start, end) with edge excluded, then the recursive relationship is easier to find.
 
 1. Two String related question: 2D recursive relationship, build table using size of the string as base condition is empty strings. Accessing values will be index-1, return value will need to use length as well. Watch out for loop condition and recursive relationship condition 
   1. [Edit Distance](https://leetcode.com/submissions/detail/44661213/): add, remove, replace(equal or not)
@@ -96,3 +97,6 @@ loc/glo 2D recursive solution for all cases of k **REDO**
 1. Expression matching: recursive to smaller pattern string to match **REDO**
   1. [Regular Expression Matching](https://leetcode.com/submissions/detail/44718871/): condition branching; complex recursive relationship
   1. [Wildcard Matching](https://leetcode.com/submissions/detail/44721144/): condition branching
+
+1. Edge not included:
+  1.  [Burst Balloons](https://leetcode.com/submissions/detail/48374073/): **Special** in that problem is modeled as for substring (start, end) with edge excluded, then the recursive relationship is easier to find. Input array needs to extend by 1 both left/right filling 1. **REDO**
