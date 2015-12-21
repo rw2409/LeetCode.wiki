@@ -43,3 +43,6 @@
   1.  [Shortest Word Distance](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/shortest_word_distance)
   2.  [Shortest Word Distance II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/shortest_word_distance_ii): check requirement, same word same pos need to skip
   3.  [Shortest Word Distance II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/shortest_word_distance_iii): BUG: forgot to put to map
+
+4.  [Binary Tree Vertical Order Traversal](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/binary_tree_vertical_order_traversal): using O(N) heap to hold all properties for all nodes, and then sort by property (height, wdith_index, visit_order), use visit_order to break tie!
+  *  Any better solution than O(N) space O(NLogN) using Hashtable?
