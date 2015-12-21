@@ -2,7 +2,7 @@
 [Problems](https://leetcode.com/tag/backtracking/)
 
 1.  Base condition
-2.  Recursive to smaller problem and add on top of subproblem solutions.
+2.  Recursive to smaller problem and add on top of subproblem solutions, remember to **reduce duplicates** in merging solutions from different sub-solutions.
 3.  If reusing the same data structure across sub-problems, needs to **reset**!
 4.  Sometimes requires pre-build dp tables or leverages efficient data structures like trie.
 
@@ -31,6 +31,9 @@
   1.  [Combination Sum](https://leetcode.com/submissions/detail/44759505/): less candidates and/or smaller target
   2.  [Combination Sum II](https://leetcode.com/submissions/detail/44762781/): less candidate or smaller target 
   3.  [Combination Sum III](https://leetcode.com/submissions/detail/44767089/): less candidate or smaller target and also check size of k 
+  4.  [Factor Combinations](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/factor_combinations): similar problem, remember to use Set to remove duplicates, skip not dividable factors to avoid TLE.
+
+
 
 3. Chess board Problems:
   1.  [Sudoku Solver](https://leetcode.com/submissions/detail/43310723/): as there is only one solution therefore we can use a second boolean recursive function to recursively place solution.
