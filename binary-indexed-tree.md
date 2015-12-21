@@ -2,7 +2,7 @@
 [Problems](https://leetcode.com/tag/binary-indexed-tree/)
 
 # Previous Bugs
-1. [Range Sum Query 2D - Mutable](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/range_sum_query_2d_mutable): What if input is one dimension? Can survive bad input?
+1. [Range Sum Query 2D - Mutable](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/range_sum_query_2d_mutable): What if input is one dimension empty array? Can survive bad input?
 
 
 # Notes
