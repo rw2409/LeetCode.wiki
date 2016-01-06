@@ -12,7 +12,7 @@
 
 2.Similar problem of [Number of Islands](https://leetcode.com/submissions/detail/45301264/) : coloring the visited board: used as visited label
   1.  [Walls and Gates](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/walls_and_gates): updating each node with smallest distance.
-  1.  [Shortest Distance from All Buildings]: BFS from candidate starts. (https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/shortest_distance_from_all_buildings): only enqueue valid candidates (not walls, doors) to improve performance.
+  1.  BFS from candidate starts: [Shortest Distance from All Buildings] (https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/shortest_distance_from_all_buildings): only enqueue valid candidates (not walls, doors) to improve performance.
 
 3.BFS to find all **shortest** paths to dest [Remove Invalid Parentheses](https://leetcode.com/submissions/detail/45307725/): double buffer and stops at right time; use stack to test valid parentheses; check visited before enqueue.
 
