@@ -8,6 +8,7 @@
 # Notes
 * Using a stack keep track of a non-decreasing region(holes in between will be higher than both left/right neighbors):[Trapping Rain Water](https://leetcode.com/submissions/detail/26418788/),[Largest Rectangle in Histogram](https://leetcode.com/submissions/detail/42710773/),[Maximal Rectangle](https://leetcode.com/submissions/detail/42717637/)
   * **REDO** [Remove Duplicate Letters](https://leetcode.com/submissions/detail/48502436/): using stack to keep track of minimum characters so far. Together with dictionary counter.
+  * [Create Maximum Number](https://leetcode.com/submissions/detail/49262078/): recursive + greedy, how to find the max number with size K in string?(leveraging stack to keep track of no increasing region)
 
 * Using one or more stack to do iterative tree traversal:
 [Binary Tree Inorder Traversal](https://leetcode.com/submissions/detail/42722223/),
