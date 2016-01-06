@@ -50,6 +50,7 @@
   1.  [Longest Substring Without Repeating Characters](https://leetcode.com/submissions/detail/46024393/)
     1.  Extension: [Longest Substring with At Most Two Distinct Characters](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/longest_substring_without_repeating_characters)
   1.  [Minimum Size Subarray Sum](https://leetcode.com/submissions/detail/46025407/): for loop + inner while
+    1.  Similar but different solution: [Maximum Size Subarray Sum Equals k](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/maximum_size_subarray_sum_equals_k): cannot apply two pointers, need to use hashtable. Hashtable is good for specific sum value K.
     1.  Extension: [Minimum Window Substring](https://leetcode.com/submissions/detail/46034063/): condition check is a map comparison instead of simple integer, but idea is still the same
 
 9. [Substring with Concatenation of All Words](https://leetcode.com/submissions/detail/46030769/): Not really use any two pointer solution. Just simply check substring with a word hist-gram
