@@ -25,7 +25,7 @@
   7.  [Combinations](https://leetcode.com/submissions/detail/44872782/): Be careful about base condition V.S empty input; Uses base function and Rec function.
   8.  [Restore IP Addresses](https://leetcode.com/submissions/detail/44882060/): Recursive based on split point. Recursive to next level only when current split is valid.
   9.  [Gray Code](https://leetcode.com/submissions/detail/44879933/): like combination
-
+  10. [Generalized Abbreviation](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/generalized_abbreviation): **Modeling as backtracking** is abit hard, also merge with previous character logic is subtle.
 
 2. Combination Sum: Sort candidates, check target 0, and subCandidate size; input target 0 and recursive target 0 is different! **Worth REDO**
   1.  [Combination Sum](https://leetcode.com/submissions/detail/44759505/): less candidates and/or smaller target
