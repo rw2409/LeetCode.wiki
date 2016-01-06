@@ -62,6 +62,8 @@ loc/glo 2D recursive solution for all cases of k **REDO**
   1. [Ugly Number II](https://leetcode.com/submissions/detail/42933514/) Optimization using separate queues or look-forward approach with a heap (**heap solution is in general appropriate for DP look-forward apporach**).
     1.  [Super Ugly Number](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/super_ugly_number): Watch out for potential **duplicates**!!! [Ugly Number II Implementation](https://leetcode.com/submissions/detail/42933514/) happens to eliminate duplicates. **How to solve with HEAP**?
 
+  1.  [Coin Change](https://leetcode.com/submissions/detail/49159611/)
+
   1. [Palindrome Partitioning II](https://leetcode.com/submissions/detail/44674756/): use reverse direction to facilitate calculation.
 
 
