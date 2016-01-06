@@ -17,3 +17,5 @@
 3.BFS to find all **shortest** paths to dest [Remove Invalid Parentheses](https://leetcode.com/submissions/detail/45307725/): double buffer and stops at right time; use stack to test valid parentheses; check visited before enqueue.
 
 4.[Smallest Rectangle Enclosing Black Pixels](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/smallest_rectangle_enclosing_black_pixels): Traverse to find boundaries. Is there any BinarySearch solution?
+
+5.[Number of Connected Components in an Undirected Graph](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/number_of_connected_components_in_an_undirected_graph): BFS + disjointSet
