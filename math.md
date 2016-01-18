@@ -13,7 +13,6 @@
 9.  [Fraction to Recurring Decimal](https://leetcode.com/submissions/detail/45828703/):  **REDO**, check bug in link
 10. [Strobogrammatic Number II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/strobogrammatic_number_ii): Number should have no leading 0s; pairs should include 0; one digit match should not contain 6 with 9
 
-
 # Notes
 1.  Same DataType value change: watch out for overflow, can use bigger data type say Long
   1.  [Reverse Integer](https://leetcode.com/submissions/detail/45521089/)
@@ -45,5 +44,7 @@
 7.  [Bulb Switcher](https://leetcode.com/submissions/detail/48438697/): further look into the relationship, understand when it can be flipped.
 
 8.  IGNORED: [Basic Calculator](https://leetcode.com/submissions/detail/33287588/); [Valid Number](https://leetcode.com/problems/valid-number/)
+
+9. [Power of Three](https://leetcode.com/problems/power-of-three/): Recursive or use **trick** of round(Math.log())
 
 _In general if you ever need to do +/-/* or any operation on integer or any datatype, be aware of possible overflows._
