@@ -11,6 +11,7 @@
   1.    [Good Implementation](https://leetcode.com/submissions/detail/45987759/): check length + (reverse only small half)  **Keep track of how many reversed, need to skip one or not, easy to follow the loop**
 1. Convert Sorted List to Binary Search Tree: <https://leetcode.com/submissions/detail/42628339/>
 1. Sort List: <https://leetcode.com/submissions/detail/42678129/> **DOUBLE BUG**
+2. [Odd Even Linked List](https://leetcode.com/submissions/detail/50971965/): bug for dealing with second half.
 
 # Notes
 * Create a [Dummy Header](https://github.com/rw2409/LeetCode/blob/master/algo/src/wr/leetcode/algo/add_two_numbers/Solution.java#L11) (with two pointers helper and ret, helper moves as list is being appended); When a problem involves removal/modification, head to list could be changed, therefore always need a dummy head. Be aware of the difference using dummy header to add new node in sequence or reverse sequence.
