@@ -3,7 +3,9 @@
 
 # Previous Bugs
 1. [Insert Interval](https://leetcode.com/submissions/detail/26888753/) **REDO**
-  1.  Left/Right which is greater.
+  1.  Overlap check: Left/Right which is greater. This could be replaced by checking if MAX(start) <= MIN(end)
+  2.  Merge is essentially MIN(start), MAX(end)
+  3.  It's very easy to forget when input interval is empty!!!
 
 2. [Sort List](https://leetcode.com/submissions/detail/45966614/) **middle split recursive to left when size = 1**,similar as [Convert Sorted List to Binary Search Tree](https://leetcode.com/submissions/detail/42628339/)
 
