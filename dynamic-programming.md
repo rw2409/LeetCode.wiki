@@ -23,7 +23,7 @@
 9. [Regular Expression Matching](https://leetcode.com/submissions/detail/44718871/): empty string matches non-empty pattern!!! not only non-empty strings
 10.  [Nim Game](https://leetcode.com/submissions/detail/46616946/): linear relationship, but could drive a formula so no need to use 0(N) space.
 11.  [Longest Increasing Subsequence](https://leetcode.com/submissions/detail/46525780/): Deriving recursive relationship BUG 
-12.  [Paint House II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_house_ii): Find MinColor when dealing with single color? **CHECK**
+12.  [Paint House II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_house_ii): Find MinColor when dealing with single color? **CHECK**: find minColor with skip is your friend! because you need to skip real min to find submin as well.
 
 
 # Notes
