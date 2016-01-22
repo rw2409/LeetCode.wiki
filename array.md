@@ -7,7 +7,7 @@
 3.  [First Missing Positive](https://leetcode.com/submissions/detail/46428675/): check for null **AND** not empty instead of **OR**: in-place solution is another **swap trick** **Leverage index to value map!** **REDO!!!**
 4.  [Missing Ranges](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/missing_ranges): last element is n-1 instead of n
 5.  [Find the Celebrity](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/find_the_celebrity): find the candidate, but needs two validation!!!
-
+6.  [Shortest Word Distance](https://leetcode.com/submissions/detail/51432727/): optimal should leverage find minimum distance between two sorted lists.
 
 # Notes
 1.  Simple Loop Iterative:[Pascal's Triangle](https://leetcode.com/submissions/detail/46348976/);[Pascal's Triangle II](https://leetcode.com/submissions/detail/46350199/)
