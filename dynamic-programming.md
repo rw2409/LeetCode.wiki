@@ -24,7 +24,7 @@
 10.  [Nim Game](https://leetcode.com/submissions/detail/46616946/): linear relationship, but could drive a formula so no need to use 0(N) space.
 11.  [Longest Increasing Subsequence](https://leetcode.com/submissions/detail/46525780/): Deriving recursive relationship BUG 
 12.  [Paint House II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_house_ii): Find MinColor when dealing with single color? **CHECK**: find minColor with skip is your friend! because you need to skip real min to find submin as well.
-
+13.  [Paint Fence](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_fence): 1-D recursive relationship, similar as Fibnacci, watch out for base case!
 
 # Notes
 1. 1-D, limited look-back recursive relation, we can use constant length array for space optimization.
@@ -37,7 +37,7 @@
   1. [Strobogrammatic Number II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/strobogrammatic_number_ii)
   1.  [Paint House](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_house): simple mutual-exclusive relationship
     1.  [Paint House II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_house_ii): O(NK) solution is tricky: leveraging everyone but firstColor can work with firstColor
-    2.  [Paint Fence](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_fence): Extension of two-step look-back, 2D optimization required. In addition, for small n <=2 use formula directly; use sum to improve native recursive relationship by O(K) **Worth Checking at least**
+    2.  [Paint Fence](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_fence): 1-D recursive relationship, similar as Fibnacci, watch out for base case!
 
 1. 1-D/2-D, max/min problem, use loc/glo optimal correlation
   1. [House Robber](https://leetcode.com/submissions/detail/44310441/): Watch out do not mod input array during optimization
@@ -75,7 +75,6 @@ loc/glo 2D recursive solution for all cases of k **REDO**
   1. [Interleaving String](https://leetcode.com/submissions/detail/44663972/): left or right
   1. [Distinct Subsequences](https://leetcode.com/submissions/detail/44669411/): recursive check out-of-boundary
   1. [Scramble String](https://leetcode.com/submissions/detail/44667309/): return value table indexing
-  1.  [Paint Fence](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/paint_fence): Extension of two-step look-back, 2D optimization required. In addition, for small n <=2 use formula directly; use sum to improve native recursive relationship by O(K) **Worth Checking at least**
   1. [Burst Balloons](https://leetcode.com/submissions/detail/48374073/): **Special** in that problem is modeled as for substring (start, end) with edge excluded, then the recursive relationship is easier to find.
 
 1. Two String related question: 2D recursive relationship, build table using size of the string as base condition is empty strings. Accessing values will be index-1, return value will need to use length as well. Watch out for loop condition and recursive relationship condition 
