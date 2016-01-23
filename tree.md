@@ -10,8 +10,8 @@
 
 # Notes
 ## Tree Traversal
-* In-Order/Post-Order/Pre-Order: Recursive + Iterative using Stack <https://github.com/rw2409/LeetCode/wiki/stack>
-  **  [Serialize and Deserialize Binary Tree](https://leetcode.com/submissions/detail/46658998/): Pre-Order or Post-Order is useful.
+* In-Order/Post-Order/Pre-Order: Recursive + Iterative using Stack <https://github.com/rw2409/LeetCode/wiki/stack>       
+[Serialize and Deserialize Binary Tree](https://leetcode.com/submissions/detail/51559819/): Pre-Order or Post-Order is useful.
 
 * Level-Order/Zig-Zag: [BFS](http://www.cnblogs.com/easonliu/p/4454213.html),
 [double buffer](https://leetcode.com/submissions/detail/42723837/),
