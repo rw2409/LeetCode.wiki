@@ -15,7 +15,7 @@
 [Unique Paths](https://leetcode.com/submissions/detail/5631342/),
 2. Recursive relation is wrong: [Triangle](https://leetcode.com/submissions/detail/44422280/)
 3. [Decode Ways](https://leetcode.com/submissions/detail/44507219/) [Base case and valid str check: miss **training zero REDO** ]
-4. [Maximum Product Subarray](https://leetcode.com/submissions/detail/44516562/)[consider locMin, locMax as there is negative values]
+4. [Maximum Product Subarray](https://leetcode.com/submissions/detail/44516562/)[consider locMin, locMax as there is negative values, watch out for single element input array!!!]
 5. [Maximum Subarray](https://leetcode.com/submissions/detail/44517689/)[input empty array check wrong!! Did the reverse!!]
 6. [Interleaving String](https://leetcode.com/submissions/detail/44663972/):Indexing two strings with a third string, len: n, array: n+1, loop: i = 0...n, access str.at(i-1), (i,j) starting(0,0) and ends (m,n)
 7. [Distinct Subsequences](https://leetcode.com/submissions/detail/44669411/): recursive check out-of-boundary
