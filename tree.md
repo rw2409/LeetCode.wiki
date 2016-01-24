@@ -58,7 +58,7 @@
 [Invert Binary Tree](https://leetcode.com/submissions/detail/43833971/)
 
 * bottom-up: MUST REDO
-[**Lowest Common Ancestor of a Binary Tree**](https://leetcode.com/submissions/detail/32963014/)(return value of the recursive function has actually changed!)
+[**Lowest Common Ancestor of a Binary Tree**](https://leetcode.com/submissions/detail/32963014/)(return value of the recursive function has actually changed!) [Recent solution](https://leetcode.com/submissions/detail/32963014/)
 
 
 ## Two-Tree Comparison:
