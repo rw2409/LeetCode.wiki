@@ -49,16 +49,16 @@
 [Unique Binary Search Trees](https://leetcode.com/submissions/detail/43518992/), 
 [Unique Binary Search Trees II](https://leetcode.com/submissions/detail/43521439/),
 (Watch out for the copy behavior and case when n == 0 or 1)
-[Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/submissions/detail/43827770/)
+
+* [Lowest Common Ancestor of a Binary Search Tree](https://leetcode.com/submissions/detail/43827770/)
+  *  [**Lowest Common Ancestor of a Binary Tree**](https://leetcode.com/submissions/detail/32963014/)(return value of the recursive function has actually changed!) [Recent solution](https://leetcode.com/submissions/detail/32963014/)
+
 [Count Complete Tree Nodes](https://leetcode.com/submissions/detail/43913103/)
   *  Tree Transform: [Binary Tree Upside Down](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/binary_tree_upside_down): figure out the right transform and do it from child to parent! **REDO**
 
 
 * bottom-up: Modification
 [Invert Binary Tree](https://leetcode.com/submissions/detail/43833971/)
-
-* bottom-up: MUST REDO
-[**Lowest Common Ancestor of a Binary Tree**](https://leetcode.com/submissions/detail/32963014/)(return value of the recursive function has actually changed!) [Recent solution](https://leetcode.com/submissions/detail/32963014/)
 
 
 ## Two-Tree Comparison:
