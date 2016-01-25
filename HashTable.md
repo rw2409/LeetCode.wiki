@@ -6,7 +6,8 @@
 1. Group Anagrams: <https://leetcode.com/submissions/detail/43304171/>
 1. 4SUM: <https://leetcode.com/submissions/detail/43316374/>
 1. Duplicates check: <https://leetcode.com/submissions/detail/43319113/>
-1. Max Points on a Line: <https://leetcode.com/submissions/detail/43320851/>
+1. Max Points on a Line: [Origin? and where to put map?](https://leetcode.com/submissions/detail/43320851/), [max instead of sum](https://leetcode.com/submissions/detail/51710043/)
+
 1. Happy Number: <https://leetcode.com/submissions/detail/30798051/> [Practice]
 1. Minimum Window Substring: <https://leetcode.com/submissions/detail/43370543/>
 1. Repeated DNA Sequences: <https://leetcode.com/submissions/detail/43379601/>
