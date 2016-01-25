@@ -12,6 +12,8 @@
 3. [Word Search II(list of words)](https://leetcode.com/submissions/detail/44989492/): [Array as visited map is more performant, remember to use set to avoid duplicates, try to avoid copy from set to list when unnecessary]
 4.  [Palindrome Partitioning (similar as minCut)] (https://leetcode.com/submissions/detail/44974003/)[build palindrome table has to use length as outer loop variable]
 5.  [Word Ladder II](https://leetcode.com/submissions/detail/44983858/): forgot to add words; tuning the BFS procedure to **enqueue only once** for every nodes.
+    1.  [Word Ladder](https://leetcode.com/submissions/detail/51690831/): length instead of edges, **using StringBuilder to replace characters at specific index, but remember to reset it back!**
+
 6.  [Word Pattern II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/word_pattern_ii): recursive using back-tracking, remember to **reset** shared premise data across different sub problems. Pattern has been reduced by 1 for sub-problem, be careful in calculating valid recursive length in recursive call.
 
 # Notes
