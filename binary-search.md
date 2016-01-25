@@ -14,6 +14,7 @@
 [Search in Rotated Sorted Array II](https://leetcode.com/submissions/detail/43948179/),
 [Find Minimum in Rotated Sorted Array](https://leetcode.com/submissions/detail/43953633/),
 [Find Minimum in Rotated Sorted Array II](https://leetcode.com/submissions/detail/43955006/),
+**BUG in Find min, REDO**
 
 * Search Range in Sorted Array (maintain boundary during binary search)
 [Search Insert Position](https://leetcode.com/submissions/detail/43963269/),
