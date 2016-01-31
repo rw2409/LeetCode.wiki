@@ -55,7 +55,7 @@ loc/glo 2D recursive solution for all cases of k **REDO**
      1. [Normal DP solution N^2](https://leetcode.com/submissions/detail/46526097/)
      1. [Sort + LCS solution N^2](https://leetcode.com/submissions/detail/46640852/)
      1. [BinarySearch + DP solution NLog(N)](https://leetcode.com/submissions/detail/46651521/)
-
+  1.  [Longest Palindrome Subset](http://www.careercup.com/question?id=5705610449387520): similar as LCS
 
 1. 1-D, full range recursive relation, has to be linear space. Could be looking back or look-forward approach
   1. [Perfect Squares](https://leetcode.com/submissions/detail/44323064/)
