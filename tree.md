@@ -65,3 +65,4 @@
 * Recursive--check for null root (single, both, none):
 [Same Tree](https://leetcode.com/submissions/detail/33293055/)
 and [Symmetric Tree](https://leetcode.com/submissions/detail/43514983/)
+  *  [Symmetric Tree](https://leetcode.com/submissions/detail/43514983/): NonRecursive solution: using BFS
