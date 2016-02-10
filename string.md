@@ -15,7 +15,11 @@
 1. [Count and Say](https://leetcode.com/submissions/detail/46160631/): first element and last element: key/count
 2. [Length of Last Word](https://leetcode.com/submissions/detail/46158871/): find start of a word, and find end of word of the last start of a word.
 3. [Longest Palindromic Substring](https://leetcode.com/submissions/detail/46163284/): should tagged as DP. Basic DP problem
-4. [Shortest Palindrome](https://leetcode.com/submissions/detail/46249961/): TLE for DP or naive Palindrome solution. C version of naive implementation pass. Could leverage KMP prefix. SKIPPED.
+  1. This problem can extend to **Longest Palindromic Subsequence**, similar structure DP problem, very similar to LCS.
+  1. [Shortest Palindrome](https://leetcode.com/submissions/detail/46249961/): TLE for DP or naive Palindrome solution. C version of naive implementation pass. Could leverage KMP prefix. SKIPPED.
+  2.  [Palindrome Permutation](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/palindrome_permutation): count + problem solving
+    1.  [Palindrome Permutation II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/palindrome_partitioning_ii): Check if there is any + Generate Half (then create mirror and add middle character); generating permutations needs recursive and remember to remove duplicates with set; reverse string remember to leverage StringBuilder.
+
 5. [Reverse Words in a String](https://leetcode.com/submissions/detail/46251322/): Trailing/prefixing empty spaces? Multiple spaces between words? Use string split functions. Reverse all and then reverse each word.
   1.  [Reverse Words in a String II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/reverse_words_in_a_string_ii): no trailing/prefix empty spaces and multi-spaces, do it in place
 6. [Read N Characters Given Read4](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/read_n_characters_given_read4): uses index from i to n, and pull from read4() if necessary.**REDO**
