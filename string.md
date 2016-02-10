@@ -1,3 +1,6 @@
+# Most frequent bugs:
+* Making sure every while loop you wrote has **break** entry point or at least not infinite loop.
+
 # Problem List
 [Problems](https://leetcode.com/tag/string/)
 
