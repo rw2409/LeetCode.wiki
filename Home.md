@@ -1,3 +1,6 @@
+# Most frequent bugs:
+* Making sure every while loop you wrote has **break** entry point or at least not infinite loop.
+
 # Indexing by Tags
 ## Data-Structure
 ### [Linked List](https://github.com/rw2409/LeetCode/wiki/linked-list)
