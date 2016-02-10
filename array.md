@@ -25,6 +25,7 @@
 5.  2D array update in place trick:
   1.  [Game of Life](https://leetcode.com/submissions/detail/46352397/): Binary result with int data type, could use encoding/decoding in place. (certain bits in binary/decimal used for prev/next)
   2.  [Set Matrix Zeroes](https://leetcode.com/submissions/detail/46344435/): Int result with int data type, could not use encoding. Based on problem property(row, col) we can employ first row/col as a trick for O(m+n) solution.
+    * further optimization could be done with in-place solution (first column/row as buffer) and two variables. Each variable represents firstRow impact on firstCol and firstCol impacts on firstRow
 
 6.  Spiral Matrix Traversal of 2D matrix; watch out for boundary use n-1 instead of n!
   1.  [Rotate Image](https://leetcode.com/submissions/detail/46439070/): nice impl; left-upper coordinate and index on spiral line
