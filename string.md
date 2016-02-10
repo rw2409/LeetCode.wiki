@@ -26,7 +26,7 @@
   1. [Longest Palindromic Substring](https://leetcode.com/submissions/detail/46163284/): should tagged as DP. Basic DP problem
     * This problem can extend to **Longest Palindromic Subsequence**, similar structure DP problem, very similar to LCS.
   2.  [Palindrome Partitioning (similar as minCut)] (https://leetcode.com/submissions/detail/44974003/)
-    * *build palindrome table has to use length as outer loop variable*
+    * *build palindrome table has to use length as outer loop variable* 
     1. [Palindrome Partitioning II](https://leetcode.com/submissions/detail/44674756/)
       * use reverse direction to facilitate calculation.
   3. [Shortest Palindrome](https://leetcode.com/submissions/detail/46249961/): TLE for DP or naive Palindrome solution. C version of naive implementation pass. Could leverage KMP prefix. SKIPPED.
