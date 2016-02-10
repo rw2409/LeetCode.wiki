@@ -33,7 +33,7 @@
 1.  Counting
   1.  [Longest Substring with At Most Two Distinct Characters](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/longest_substring_with_at_most_two_distinct_characters): count of occurances
   2.  [Palindrome Permutation](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/palindrome_permutation): count + problem solving
-    1.  [Palindrome Permutation II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/palindrome_partitioning_ii): Check if there is any + Generate Half (then create mirror and add middle character); generating permutations needs recursive and remember to remove duplicates with set.
+    1.  [Palindrome Permutation II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/palindrome_partitioning_ii): Check if there is any + Generate Half (then create mirror and add middle character); generating permutations needs recursive and remember to remove duplicates with set; reverse string remember to leverage StringBuilder.
 
   3.  [Two Sum III - Data structure design](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/two_sum_iii_data_structure_design): count + equal pair check!!
 
