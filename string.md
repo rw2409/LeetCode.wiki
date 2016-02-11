@@ -22,7 +22,7 @@
     1. [Palindrome Partitioning II](https://leetcode.com/submissions/detail/44674756/)
       * use reverse direction to facilitate calculation.
 
-3. Palindromic Problems Summary: 
+4. Palindromic Problems Summary: 
   1. [Longest Palindromic Substring](https://leetcode.com/submissions/detail/46163284/): should tagged as DP. Basic DP problem
     * This problem can extend to **Longest Palindromic Subsequence**, similar structure DP problem, very similar to LCS.
   2.  [Palindrome Partitioning (similar as minCut)] (https://leetcode.com/submissions/detail/44974003/)
@@ -45,8 +45,11 @@
     * **MEETING Pointers**, skip invalid ones, match ignore cases
     * break from the first not match.
 
-5. [Reverse Words in a String](https://leetcode.com/submissions/detail/46251322/): Trailing/prefixing empty spaces? Multiple spaces between words? Use string split functions. Reverse all and then reverse each word.
-  1.  [Reverse Words in a String II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/reverse_words_in_a_string_ii): no trailing/prefix empty spaces and multi-spaces, do it in place
+5. Palindrome Cont.: Reverse Summary 
+  1. [Reverse Words in a String](https://leetcode.com/submissions/detail/46251322/): Trailing/prefixing empty spaces? Multiple spaces between words? Use string split functions. Reverse all and then reverse each word.
+    1. [Reverse Words in a String II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/reverse_words_in_a_string_ii): no trailing/prefix empty spaces and multi-spaces, do it in place
+  3. [Rotate Array](https://leetcode.com/submissions/detail/46340959/): special trick of using reverse O(1) space; make sure k is positive and smaller than total size.
+
 6. [Read N Characters Given Read4](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/read_n_characters_given_read4): uses index from i to n, and pull from read4() if necessary.**REDO**
   1.  [Read N Characters Given Read4 II - Call multiple times](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/read_n_characters_given_read4_ii_call_multiple_times): uses global variable to maintain status
   2.  [Flatten 2D Vector](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/flatten_2d_vector): Similar but this problem can have multiple leading empty vectors but Read4 empty means finished.
