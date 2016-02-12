@@ -45,12 +45,11 @@
   1. [Maximum Subarray](https://leetcode.com/submissions/detail/44517717/): Two pointer, divide conquer solution available as well.
   1. [Maximum Product Subarray](https://leetcode.com/submissions/detail/44516954/): 2D recursive relationship solution TLE.
   1. [Longest Valid Parentheses](https://leetcode.com/submissions/detail/44624850/): 2D recursive relationship solution TLE, 1D loc solution works but the relationship is very tricky. **REDO**
-  1. [Best Time to Buy and Sell Stock IV](https://leetcode.com/submissions/detail/44655488/): 
-loc/glo 2D recursive solution for all cases of k **REDO**
+  1. [Best Time to Buy and Sell Stock IV](https://leetcode.com/submissions/detail/53280918/):**Critical is for local when last buy happen on day i-1 or not**
      1. [k = 1 : Best Time to Buy and Sell Stock I](https://leetcode.com/submissions/detail/44315620/)
      1. [k = Infinity: Best Time to Buy and Sell Stock II](https://leetcode.com/submissions/detail/23615217/)
      1. [k = 2: Best Time to Buy and Sell Stock III](https://leetcode.com/submissions/detail/44655973/)
-     1. [cooldown after sell: Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/submissions/detail/46809321/):N^2 solution
+     1. [cooldown after sell: Best Time to Buy and Sell Stock with Cooldown](https://leetcode.com/submissions/detail/53282357/): **WATCH OUT FOR i <=3**
   1.  [Longest Increasing Subsequence](https://leetcode.com/submissions/detail/46526097/):
      1. [Normal DP solution N^2](https://leetcode.com/submissions/detail/46526097/)
      1. [Sort + LCS solution N^2](https://leetcode.com/submissions/detail/46640852/)
