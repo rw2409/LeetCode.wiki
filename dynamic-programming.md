@@ -14,7 +14,6 @@
 1. with optimized space reset the element first before any self-add (+=/ *=) operation.
 [Unique Paths](https://leetcode.com/submissions/detail/5631342/),
 2. Recursive relation is wrong: [Triangle](https://leetcode.com/submissions/detail/44422280/)
-3. [Decode Ways](https://leetcode.com/submissions/detail/44507219/) [Base case and valid str check: miss **training zero REDO** ]
 4. [Maximum Product Subarray](https://leetcode.com/submissions/detail/44516562/)[consider locMin, locMax as there is negative values, watch out for single element input array!!!]
 5. [Maximum Subarray](https://leetcode.com/submissions/detail/44517689/)[input empty array check wrong!! Did the reverse!!]
 6. [Interleaving String](https://leetcode.com/submissions/detail/44663972/):Indexing two strings with a third string, len: n, array: n+1, loop: i = 0...n, access str.at(i-1), (i,j) starting(0,0) and ends (m,n)
@@ -28,6 +27,9 @@
 
 # Notes
 1. 1-D, limited look-back recursive relation, we can use constant length array for space optimization.
+  1. [Decode Ways](https://leetcode.com/submissions/detail/44507219/) [Base case and valid str check: miss **training zero REDO** ]
+  * Clarify what to do with empty string
+  * Can use String comparison to limit to str between "10" and "26"
   1. [House Robber](https://leetcode.com/submissions/detail/44310441/): Watch out do not mod input array during optimization
   1. [House Robber ii](https://leetcode.com/submissions/detail/44318305/): circle, split into two execution of linear version
   1. [Maximum Subarray](https://leetcode.com/submissions/detail/44517717/): loc/glo solution linear time constant space
