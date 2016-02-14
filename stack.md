@@ -18,6 +18,9 @@
   *  [Inorder Successor in BST](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/inorder_successor_in_bst)
     1.  Method1: O(N) time: in-order iterate and find next
     2.  Method2: O(LogN) time: use stack to keep track of biggers along path and check smallest bigger parents or smallest bigger child, similar as [Nearest K nodes](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/closest_binary_search_tree_value_ii) problem. But this solution cannot deal with duplicated nodes in BST
+    3. In general, successor for 
+      * General Binary Tree: if no parent pointer, O(N), otherwise O(h)
+      * BST: does not require parent pointer, always O(h)
 
 * While Zig-zag is using double buffer 
 [Binary Tree Zigzag Level Order Traversal](https://leetcode.com/submissions/detail/42723837/)
