@@ -31,5 +31,5 @@
 List node = header;
 for ( int i = 0; i < n; ++i) { node = node.next}; node is the n indexed node now.
 `
-* [Reverse Nodes in k-Group](https://leetcode.com/submissions/detail/53470270/): watch out for hasMorethanK implementation; using two helpers, one for entire list the other for group/pair of k.
+* [Reverse Nodes in k-Group](https://leetcode.com/submissions/detail/53470270/): watch out for hasMorethanK implementation; using two helpers, one for entire list the other for group/pair of k. remember to advance helper of entire list after connecting with group helper.
   * [Swap Nodes in Pairs](https://leetcode.com/submissions/detail/53468453/): very similar, 
