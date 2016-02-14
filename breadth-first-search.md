@@ -4,7 +4,7 @@
 # Previous Bugs
 1.[Surrounded Regions](https://leetcode.com/submissions/detail/45298397/), [Number of Islands](https://leetcode.com/submissions/detail/45301230/)
 [**visited check difference for BFS/DFS, See differences between board problems using dfs or backtracking**]
-
+  * For surrounded regions, it's easier to start with edge 0 and BFS, and reset all other zeros. 
 2.[Walls and Gates](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/walls_and_gates): TLE caused by not filtering gates.
 
 # Notes
