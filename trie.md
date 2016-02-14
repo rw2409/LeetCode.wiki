@@ -8,5 +8,5 @@
 * Use iterative implementation instead of recursive for plain matching: more efficient [Array Implementation more efficient]
 [Implement Trie (Prefix Tree)](https://leetcode.com/submissions/detail/43132154/)
 
-* However, for wild-card matching, it's more efficient to use a recursive version implementation
+* However, for **wild-card** matching, especially multiple occurrences of the wild card, it's more efficient to use a recursive version implementation
 [https://leetcode.com/submissions/detail/43135279/](https://leetcode.com/submissions/detail/43135279/)
