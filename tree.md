@@ -6,7 +6,7 @@
 1. [Path Sum: definition of path](https://leetcode.com/submissions/detail/43724806/)
 1. [Path Sum ii: order of parent/child nodes](https://leetcode.com/submissions/detail/43727560/)
 1. [Populating Next Right Pointers in Each Node](https://leetcode.com/submissions/detail/43731707/),
-  * [Populating Next Right Pointers in Each Node II](https://leetcode.com/submissions/detail/43733100/) worth redoing: from right to left to avoid null check, use conditional operation to avoid null check.
+  * [Populating Next Right Pointers in Each Node II](https://leetcode.com/submissions/detail/43733100/) worth redoing: **from right to left** to avoid null check, **use conditional operation** to avoid null check.
 1. [Count Complete Tree Nodes](https://leetcode.com/submissions/detail/43913103/) Algorithm and bug
 
 # Notes
