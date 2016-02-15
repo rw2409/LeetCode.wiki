@@ -8,6 +8,7 @@
 1. [Populating Next Right Pointers in Each Node](https://leetcode.com/submissions/detail/43731707/),
   * [Populating Next Right Pointers in Each Node II](https://leetcode.com/submissions/detail/43733100/) worth redoing: **from right to left** to avoid null check, **use conditional operation** to avoid null check.
 1. [Count Complete Tree Nodes](https://leetcode.com/submissions/detail/43913103/) Algorithm and bug
+1. [Binary Tree Maximum Path Sum](https://leetcode.com/submissions/detail/53511619/):MetaData (**For null node: pathSum use max negative, singlePath use 0**)
 
 # Notes
 ## Tree Traversal
@@ -41,7 +42,7 @@
 ,[Minimum Depth of Binary Tree](https://leetcode.com/submissions/detail/43623294/)(different with maxDepth)
 ,[Binary Tree Paths](https://leetcode.com/submissions/detail/43815902/)
 ,[Sum Root to Leaf Numbers](https://leetcode.com/submissions/detail/43824640/) (no naive simple recursive)
-,[Binary Tree Maximum Path Sum](https://leetcode.com/submissions/detail/43911974/):MetaData
+,[Binary Tree Maximum Path Sum](https://leetcode.com/submissions/detail/53511619/):MetaData (For null node: pathSum use max negative, singlePath use 0 )
 ,[Binary Tree Longest Consecutive Sequence](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/longest_consecutive_sequence):MetaData
 ,[Count Univalue Subtrees](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/count_univalue_subtrees):MetaData
 
