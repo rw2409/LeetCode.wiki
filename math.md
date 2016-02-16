@@ -37,7 +37,9 @@
   3.  [Add Two Numbers](https://leetcode.com/submissions/detail/42327108/)
   4.  [Multiply Strings](https://leetcode.com/submissions/detail/45626326/): **carry > 0** instead of >=
 
-5.  Excel problems: [Excel Sheet Column Title](https://leetcode.com/submissions/detail/45816666/) and [Excel Sheet Column Number](https://leetcode.com/submissions/detail/45812573/)
+5.  Excel problems: firstly use powers of 26 to represent the value.
+  * [Excel Sheet Column Title](https://leetcode.com/submissions/detail/53614788/): always get rid of the last field, treating 0 as 26! reduce and divide!
+  * [Excel Sheet Column Number](https://leetcode.com/submissions/detail/45812573/): this is easy once figure out the representation!
 
 6.  [Add Digits](https://leetcode.com/submissions/detail/41529403/) check all inputs from 0 to k
 
