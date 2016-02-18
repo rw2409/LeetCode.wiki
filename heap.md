@@ -9,4 +9,6 @@
 
 # Notes
 1.  Merging or k-th largest/minimum element
-2.  [Meeting Rooms II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/meeting_rooms_ii)
+2.  [Meeting Rooms II](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/meeting_rooms_ii):
+  * Solution 1: translate meetings into events and sort by time, maintains a count. **(meeting ends before meeting starts while sorting!)**
+  * Solution 2: maintains a heap of intervals sorted by finish time. keep track of max size of the heap while iterating meetings.
