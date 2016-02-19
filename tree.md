@@ -18,7 +18,8 @@
 * Level-Order/Zig-Zag: [BFS](http://www.cnblogs.com/easonliu/p/4454213.html),
 [double buffer](https://leetcode.com/submissions/detail/42723837/),
 [Level-Order-Bottom](https://leetcode.com/submissions/detail/43712721/),
-[Binary Tree Right Side View](https://leetcode.com/submissions/detail/43833413/)
+[Binary Tree Right Side View](https://leetcode.com/submissions/detail/43833413/) 
+  * [Binary Tree Vertical Order Traversal](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/binary_tree_vertical_order_traversal): using BFS to level traverse the tree and keep track of x position for each node and append into x-position based table. Along the way keep track of min/max of x.
 
 * Recover from Inorder and [Post-Order](https://leetcode.com/submissions/detail/43621301/) or [Pre-Order](https://leetcode.com/submissions/detail/43619306/), not necessarily BST. If BST, could leverage binary search to speedup
 
@@ -27,9 +28,6 @@
 * [Flatten Binary Tree to Linked List(connect after recursive calls)](https://leetcode.com/submissions/detail/43729931/)
   * Do rightChild first and then leftChild.
 * [Kth Smallest Element in a BST](https://leetcode.com/submissions/detail/43821396/)
-
-* [Binary Tree Vertical Order Traversal](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/binary_tree_vertical_order_traversal): using O(N) heap to hold all properties for all nodes, and then sort by property (height, wdith_index, visit_order), use visit_order to break tie!
-  *  Any better solution than O(N) space O(NLogN) using Hashtable?
 
 ## Single Tree Recursive:
 * information pass: top-down
