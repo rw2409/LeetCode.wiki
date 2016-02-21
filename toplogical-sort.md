@@ -2,7 +2,7 @@
 [Problems](https://leetcode.com/tag/topological-sort/)
 
 # Previous Bugs
-1.  **REDO** [Alien Dictionary](https://leetcode.com/submissions/detail/48156329/)
+1.  **REDO** [Alien Dictionary](https://leetcode.com/submissions/detail/54124967/)
   1.  Survive from invalid edge input
   2.  Check total nodes number is equal to sorted nodes
 
