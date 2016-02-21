@@ -7,6 +7,7 @@
 3. [Basic Calculator II](https://leetcode.com/submissions/detail/33288862/): SKIPPED, Post-fix expression with +-*/
 4. [Compare Version Numbers](https://leetcode.com/submissions/detail/46255247/): multiple version number dot? Range within Integer? Integer comparison or Lexical comparison?
 5. [Text Justification](https://leetcode.com/submissions/detail/46260971/): single word not end of line, empty string word (There was also a bug in writing spaces for normal lines) **Worth revisiting all edge cases**
+  * [Solution](https://leetcode.com/submissions/detail/54117526/): distinguish between consumed/required, **Remember to upate required when create new str**. 
 6. [Read N Characters Given Read4](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/read_n_characters_given_read4)
 7. [One Edit Distance](https://github.com/rw2409/LeetCode/tree/master/algo/src/wr/leetcode/algo/one_edit_distance): special optimization for one difference, make sure left is always greater than right **REDO**
   1.  Different with [Edit Distance](https://leetcode.com/submissions/detail/44661213/), overkill will TLE
